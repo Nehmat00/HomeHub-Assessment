@@ -34,7 +34,7 @@ button{
 
 select{
  border-radius: 1rem;
- background-color: rgb(236, 201, 149);
+ background-color: #f5ca84;
  color: #083b44;
  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 
@@ -60,14 +60,31 @@ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 ul{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color:  #f5ca84;
+}
+ul li {
+ float: left;
 
 }
 
-li{
+ li a{
+ display: block;
+ color: #083b44;
+ text-align: center;
+ text-decoration: none;
 
 }
+
+  li a:hover{
+  background-color: aliceblue;
+}
+
 
 p{
+    color: #083b44;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
@@ -85,6 +102,7 @@ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 .About{
+  color: #083b44;
   background-color: rgb(185, 216, 216);
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 
