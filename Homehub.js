@@ -49,24 +49,32 @@ const mockDATA = [
 ];
 
 
+const Projects = document.getElementById("Projects");
 function CreateCard(data){
  mockDATA.forEach((data){
    const card = document.createElement("article")
-   card.classList = "card-list";
-   const cardContent = `<article class = "card>
-   <div class = "card-list">
-    <h2>{data.Title}</h2>
-    <p>{data.Category}<p>
-    <p>{data.Category} <p>
-    <p>{data.SubCategory} <p>
-    <p>{data.Description} <p>
-    <p>{data.Materials} <p>
-    <p>{data.Steps} <p>
-    <p>{data.Cost} <p>
-    <p>{data.Time} <p>
-    </div>
-   </article>`
-   ;
-   Container.textContent += card;
+   card.className = "card-list";
+   const title = document.createElement("h2");
+   title.textContent = data.Title;
+
+   const Category = document.createElement("p");
+
+   const Subcategory = document.createElement("p");
+
+   const Description = document.createElement("p");
+
+   const Materials = document.createElement("p");
+
+   const Steps = document.createElement("p");
+
+   const Cost = document.createElement("p");
+
+   const Time = document.createElement("p");
+
+   });
+
+   return card; 
  }
+  mockDATA.forEach(function(data){
+    Projects.appendChild(CreateCard(data));
 });
