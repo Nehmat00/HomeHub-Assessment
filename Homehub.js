@@ -43,7 +43,29 @@ const mockDATA = [
     Steps: "paint",
     Cost: "67.",
     Time: "26",
-    Featured: true
+    Featured: true,
+
+    id: 5,
+    Title: "Paint",
+    Category: "DIY",
+    Subcategory: "Painting",
+    Description: "painting",
+    Materials: "paint",
+    Steps: "paint",
+    Cost: "67.",
+    Time: "26",
+    Featured: true,
+
+    id: 6,
+    Title: "Paint",
+    Category: "DIY",
+    Subcategory: "Painting",
+    Description: "painting",
+    Materials: "paint",
+    Steps: "paint",
+    Cost: "67.",
+    Time: "26",
+    Featured: true,
  
  
    }
@@ -67,21 +89,27 @@ function CreateCard(data){
    const title = document.createElement("h2");
    title.textContent = data.Title;
    card.appendChild(title);
-
    const Category = document.createElement("p");
    Category.textContent = "Category: " + data.Category;
+   card.appendChild(Category);
    const Subcategory = document.createElement("p");
    Subcategory.textContent = "Sub-Category: " +  data.Subcategory;
+   card.appendChild(Subcategory);
    const Description = document.createElement("p");
    Description.textContent =  "Description: " +  data.Description;
+   card.appendChild(Description);
    const Materials = document.createElement("p");
    Materials.textContent = "Materials: " +  data.Materials;
+   card.appendChild(Materials);
    const Steps = document.createElement("p");
    Steps.textContent =  "Instructions: " +  data.Steps;
+   card.appendChild(Steps);
    const Cost = document.createElement("p");
    Cost.textContent = "£: " +  data.Cost;
+   card.appendChild(Cost);
    const Time = document.createElement("p");
    Time.textContent = "Time: " + data.Time;
+   card.appendChild(Time);
    
      return card; 
 
