@@ -55,7 +55,7 @@ const Featured = document.getElementById("Featured");
 
   });
 
-  const LifeHacks = document.getElementById("Life Hacks");
+  const LifeHacks = document.getElementById("LifeHacks");
  mockDATA.forEach(function(data){
   if (data.Category === "LifeHacks"){
     LifeHacks.appendChild(CreateCard(data));
@@ -68,10 +68,19 @@ document.addEventListener('click', (e) => {
   const link = e.target.closest("[data-category]")
   const SelectedSubCategory = link.dataset.subcategory
   const SelectedCategory =  link.dataset.category
- 
-
-  const match = mockDATA.filter(function(data) return data.Category === SelectedSubCategory);
+  const matches = mockDATA.filter(function(data) {
+    return data.Category === SelectedSubCategory
 });
+
+ const container = document.getElementById(SelectedCategory);
+ container.textContent = "";
+ matches.forEach(function(data) {
+  
+   container.appendChild(CreateCard(data));
+   });
+
+});
+  
 
 function Subcategories(data){
  if(data.Subcategory in ["Painting", "Repairs", "Carpentry"]){
@@ -79,7 +88,7 @@ function Subcategories(data){
  } else if(data.Subcategory in ["Kitchen", "Bathroom", "Living Room", "Garden"]){
      return "Projects";
  }else if (data.Subcategory in ["Storage", "Cleaning", "Other"]){
-    return "Life Hacks";
+    return "LifeHacks";
  } 
   return null;
 } 
