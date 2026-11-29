@@ -179,7 +179,8 @@ html{
 }
 
 .Disclaimer{
-     flex-wrap: wrap;
+  gap: 1rem;
+  flex-wrap: wrap;
   display: flex;
   margin-bottom: 1rem;
   margin-top: 1rem;
@@ -189,6 +190,7 @@ html{
 .reasons{
      flex-wrap: wrap;
   display: flex;
+  gap: 1rem;
   margin-bottom: 1rem;
   margin-top: 1rem;
 }
