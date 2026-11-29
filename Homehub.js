@@ -1,76 +1,41 @@
 const mockDATA = [
-
-   {
-    id: 1,
-    Title: "Paint",
-    Category: "DIY",
-    Subcategory: "Painting",
-    Description: "painting",
-    Materials: "paint",
-    Steps: "paint",
-    Cost: "67.",
-    Time: "26",
-    Featured: false,
-
-    id: 2,
-    Title: "Paint",
-    Category: "DIY",
-    Subcategory: "Painting",
-    Description: "painting",
-    Materials: "paint",
-    Steps: "paint",
-    Cost: "67.",
-    Time: "26",
-    Featured: true,
-
-    id: 3,
-    Title: "Paint",
-    Category: "DIY",
-    Subcategory: "Painting",
-    Description: "painting",
-    Materials: "paint",
-    Steps: "paint",
-    Cost: "67.",
-    Time: "26",
-    Featured: false,
-
-    id: 4,
-    Title: "Paint",
-    Category: "DIY",
-    Subcategory: "Painting",
-    Description: "painting",
-    Materials: "paint",
-    Steps: "paint",
-    Cost: "67.",
-    Time: "26",
-    Featured: true,
-
-    id: 5,
-    Title: "Paint",
-    Category: "DIY",
-    Subcategory: "Painting",
-    Description: "painting",
-    Materials: "paint",
-    Steps: "paint",
-    Cost: "67.",
-    Time: "26",
-    Featured: true,
-
-    id: 6,
-    Title: "Paint",
-    Category: "DIY",
-    Subcategory: "Painting",
-    Description: "painting",
-    Materials: "paint",
-    Steps: "paint",
-    Cost: "67.",
-    Time: "26",
-    Featured: true,
- 
- 
-   }
-
-
+    {
+        id: 1,
+        Title: "Paint a room",
+        Category: "DIY",
+        Subcategory: "Painting",
+        Description: "painting",
+        Materials: "paint",
+        Steps: "paint",
+        Cost: "67",
+        Time: "26",
+        Featured: false
+    },
+    {
+        id: 2,
+        Title: "Paint a fence",
+        Category: "DIY",
+        Subcategory: "Painting",
+        Description: "painting",
+        Materials: "paint",
+        Steps: "paint",
+        Cost: "67",
+        Time: "26",
+        Featured: true
+    },
+    {
+        id: 3,
+        Title: "Paint a door",
+        Category: "DIY",
+        Subcategory: "Painting",
+        Description: "painting",
+        Materials: "paint",
+        Steps: "paint",
+        Cost: "67",
+        Time: "26",
+        Featured: false
+    }
+   
 ];
 
 const Featured = document.getElementById("Featured");
@@ -105,7 +70,7 @@ function CreateCard(data){
    Steps.textContent =  "Instructions: " +  data.Steps;
    card.appendChild(Steps);
    const Cost = document.createElement("p");
-   Cost.textContent = "£: " +  data.Cost;
+   Cost.textContent = "Cost (£): " +  data.Cost;
    card.appendChild(Cost);
    const Time = document.createElement("p");
    Time.textContent = "Time: " + data.Time;

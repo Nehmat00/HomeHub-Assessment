@@ -194,3 +194,12 @@ html{
   margin-bottom: 1rem;
   margin-top: 1rem;
 }
+
+.card-list{
+  background-color: rgb(185, 216, 216);
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+  border-radius: 1rem;
+  padding: 1rem;
+
+}
