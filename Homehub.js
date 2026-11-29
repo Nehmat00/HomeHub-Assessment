@@ -64,8 +64,19 @@ const Featured = document.getElementById("Featured");
   });
 
 
+document.addEventListener('click', (e) => {
+   
+})
 
+function Subcategories(data){
+ if(data.Subcategory in ["Painting", "Repairs", "Carpentry"]){
 
+ } else if(data.Subcategory in ["Kitchen", "Bathroom", "Living Room", "Garden"]){
+
+ }else if (data.Subcategory in ["Storage", "Cleaning", "Other"]){
+
+ }
+} 
 
 const Projects = document.getElementById("Projects");
 function CreateCard(data){
