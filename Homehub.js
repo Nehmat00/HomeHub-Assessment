@@ -2,7 +2,7 @@ const mockDATA = [
 
    {
     id: 1,
-    Title: "Replace kitchen tap",
+    Title: "Paint",
     Category: "DIY",
     Subcategory: "Painting",
     Description: "painting",
@@ -11,7 +11,6 @@ const mockDATA = [
     Cost: "67.",
     Time: "26",
  
-
    }
 
 
