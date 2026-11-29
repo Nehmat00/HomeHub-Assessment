@@ -64,13 +64,7 @@ const Featured = document.getElementById("Featured");
   });
 
 
- mockDATA.forEach(function(data){
-  if (data.warning){
-    const warning = document.createElement('p')
-    warning.textContent = '⚠️ DO NOT ATTEMPT PROJECT YOURSELF' + data.warning
-  }
 
-  });
 
 
 const Projects = document.getElementById("Projects");
@@ -103,7 +97,12 @@ function CreateCard(data){
    const Time = document.createElement("p");
    Time.textContent = "Time: " + data.Time;
    card.appendChild(Time);
-   
+  
+  if (data.warning){
+    const warning = document.createElement('p')
+    warning.textContent = '⚠️ DO NOT ATTEMPT PROJECT YOURSELF: ' + data.warning
+    card.appendChild(warning);
+  }
      return card; 
 
    }
