@@ -66,6 +66,11 @@ const Featured = document.getElementById("Featured");
 
 document.addEventListener('click', (e) => {
    
+  const SelectedSubCategory = link.dataset.subcategory
+  const SelectedCategory =  link.dataset.category
+ 
+
+  const match = mockDATA.filter(function(data)data.SelectedSubCategory === data.SelectedCategory)
 })
 
 function Subcategories(data){
