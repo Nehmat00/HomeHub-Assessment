@@ -1,1 +1,42 @@
 # HomeHub-Assessment
+
+## HomeHub Overview
+
+Homehub is a website where users can share their own tips or browse tips from others ranging from lifehacks to DIY to larger home projects. This website is aimed at homeowners or beginners that are interested in DIY projects.
+## Project Timeline
+
+| Day | Task | Completion |
+|---|---|---|
+| Sun 29 |F01 testing basic css and html and java mock data readme created and tables| |
+| Mon 30|F02 and F03| |
+| Tue Dec 1|F04 and F06  | |
+| Wed Dec 2 |F08 and F12|  |
+| Thu Dec 3| F13|  |
+| Fri Dec 4|Debugging finish readme documentation  | |
+| Sat Dec 5 |Final testing with proof | |
+| Sun Dec 6 |Prepare for submitting final checks| |
+| Mon Dec 7 |Submission | |
+
+## Feature Justifications
+| Feature | Name | Why |
+|---|---|---|
+| F01 |Homepage| |
+| F02 |Category browsing  | |
+| F03|Keyword search  | |
+| F04 |Cost sort |  |
+| F06|Tip Submission |  |
+| F08|Navigation (Desktop and Mobile)  | |
+| F12 |Likes | |
+| F13 |About| |
+| F13 |Contact Form | |
+
+## Testing 
+
+| Feature ID | What is being tested | Expected result | Actual result | Pass/Fail |
+|------------|----------------------|-----------------|---------------|-----------|
+| F01 | Open the page and scroll to Home Projects | One card is shown for each item in the data array | Cards don't show on the website | Fail |
+| F01 |Useful entry points  | Entry points such as browse projects works | Submit tips and life hacks not responding |Fail  |
+| F01 |About page displays  | About page displays | Displays correctly and easily readable | Pass |
+| F02 |  |  |  |  |
+| F02 |  |  |  |  |
+| F02 |  |  |  |  |
