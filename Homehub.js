@@ -2,7 +2,7 @@ const mockDATA = [
     {
         id: 1,
         Title: "Paint a room",
-        Category: "DIY",
+        Category: "LifeHacks",
         Subcategory: "Painting",
         Description: "painting",
         Materials: "paint",
@@ -14,7 +14,7 @@ const mockDATA = [
     {
         id: 2,
         Title: "Paint a fence",
-        Category: "DIY",
+        Category: "Projects",
         Subcategory: "Painting",
         Description: "painting",
         Materials: "paint",
@@ -48,7 +48,7 @@ const Featured = document.getElementById("Featured");
 
   const DIY = document.getElementById("DIY");
  mockDATA.forEach(function(data){
-  if (data.Category === DIY){
+  if (data.Category === "DIY"){
     DIY.appendChild(CreateCard(data));
   }
 
@@ -56,14 +56,16 @@ const Featured = document.getElementById("Featured");
 
   const LifeHacks = document.getElementById("Life Hacks");
  mockDATA.forEach(function(data){
-  if (data.Category === LifeHacks){
+  if (data.Category === "LifeHacks"){
     LifeHacks.appendChild(CreateCard(data));
   }
 
   });
 
+
 const Projects = document.getElementById("Projects");
 function CreateCard(data){
+  
 
    const card = document.createElement("article")
    card.className = "card-list";
@@ -98,5 +100,8 @@ function CreateCard(data){
 
    
   mockDATA.forEach(function(data){
+     if (data.Category === "Projects"){
     Projects.appendChild(CreateCard(data));
+  }
+  
 });

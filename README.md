@@ -37,6 +37,6 @@ Homehub is a website where users can share their own tips or browse tips from ot
 | F01 | Open the page and scroll to Featured | One card is shown for each item in the data array | Cards don't show on the website | Pass |
 | F01 |Useful entry points  | Entry points such as browse projects works | Submit tips and life hacks not responding |Pass  |
 | F01 |About page displays  | About page displays | Displays correctly and easily readable | Pass |
-| F02 |  |  |  |  |
-| F02 |  |  |  |  |
-| F02 |  |  |  |  |
+| F02 |Category browsing  |Click the category links leading to that category  | Links take you to that section  |Pass |
+| F02 |Sub-Category browsing  |Click the sub-category link only show that specific subcategory  |  |  |
+
