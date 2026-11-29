@@ -65,13 +65,13 @@ const Featured = document.getElementById("Featured");
 
 
 document.addEventListener('click', (e) => {
-   
+  const link = e.target.closest("[data-category]")
   const SelectedSubCategory = link.dataset.subcategory
   const SelectedCategory =  link.dataset.category
  
 
-  const match = mockDATA.filter(function(data)data.SelectedSubCategory === data.SelectedCategory)
-})
+  const match = mockDATA.filter(function(data) return data.Category === SelectedSubCategory);
+});
 
 function Subcategories(data){
  if(data.Subcategory in ["Painting", "Repairs", "Carpentry"]){
