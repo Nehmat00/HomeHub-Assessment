@@ -10,6 +10,7 @@ const mockDATA = [
     Steps: "paint",
     Cost: "67.",
     Time: "26",
+    Featured: false,
 
     id: 2,
     Title: "Paint",
@@ -20,7 +21,7 @@ const mockDATA = [
     Steps: "paint",
     Cost: "67.",
     Time: "26",
-
+    Featured: true,
 
     id: 3,
     Title: "Paint",
@@ -31,6 +32,7 @@ const mockDATA = [
     Steps: "paint",
     Cost: "67.",
     Time: "26",
+    Featured: false,
 
     id: 4,
     Title: "Paint",
@@ -41,6 +43,7 @@ const mockDATA = [
     Steps: "paint",
     Cost: "67.",
     Time: "26",
+    Featured: true
  
  
    }
@@ -48,6 +51,13 @@ const mockDATA = [
 
 ];
 
+const Featured = document.getElementById("Featured");
+ mockDATA.forEach(function(data){
+  if (Featured === true){
+    Featured.appendChild(CreateCard(data));
+  }
+
+  });
 
 const Projects = document.getElementById("Projects");
 function CreateCard(data){
