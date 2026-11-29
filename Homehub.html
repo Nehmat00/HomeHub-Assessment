@@ -39,7 +39,7 @@
 </ul>
 
 </nav>
-<section id = "About">
+<section id = "About" class = "About">
 <h2>About</h2>
 <p>Welcome to homehub! this platform allows users to share their ideas tips and tricks to improve their Homelife!</p>
 <p>Users can find DIY projects that can suit their own budget and time!</p>
@@ -51,7 +51,7 @@
 </ul>
 </section>
 
-<nav id = "Entry-Points">
+<nav id = "Entry-Points" class = "Entry">
 <a href = "#Projects">Browse Home Projects</a>
 <a href = "#DIY">Browse DIY</a>
 <a href = "#LifeHacks">Browse Life Hacks</a>
@@ -69,7 +69,7 @@
 </section>
 
 
-<section>
+<section  class = "HomeProjects">
     <h2>Home Projects</h2>
 <div  id = "Projects">
 </div>
@@ -81,13 +81,13 @@
 </div>
 </section>
 
-<section>
+<section class = "LifeHacks">
     <h2>Life Hacks</h2>
 <div  id = "Life Hacks">
 </div>
 </section>
 
-<div  id = "Submit">
+<div  class = "Submit">
     <h2>Submit Form</h2>
     <form>
     
@@ -138,7 +138,7 @@
      <input  type = "number" id = "Time" placeholder = "Enter total time..">
     </div>
            
-     <div id = Disclaimer>
+     <div class = Disclaimer>
     <h4>Certain projects marked with a (⚠️) require a professional do not under any circumstances attempt these type of projects yourself </h4>
     <input type = "checkbox" id = "Electric">
     <label for="technical">⚠️Electricity</label>
@@ -149,9 +149,10 @@
     <input type = "checkbox" id = "Structural">
     <label for="Structural">⚠️Structural</label>
     </div>
+    <button type = "submit" id = "AddTip">Add Tip</button>
     </form>
 
-    <button type = "submit" id = "AddTip">Add Tip</button>
+
 </div>
 
 
@@ -167,7 +168,7 @@
         <input type = "text" placeholder = "youremail@gmail.com.."> 
          <label for="technical">Email:</label>
     </div>
-        <div id = reasons>
+        <div id = reasons class = "reasons">
     <input type = "checkbox" id = "technical">
     <label for="technical">Technical issue</label>
     <input type = "checkbox" id = "help">
@@ -178,10 +179,11 @@
     <label for="account">Account</label>
     <textarea type = "text" id = "other"></textarea>
     <label for = "other">Please State your reason..</label>
+    <button type = "submit" id = "SubmitContact">Submit</button>
     </div>
 
     </form>
-    <button type = "submit" id = "SubmitContact">Submit</button>
+
 
 </div>
 

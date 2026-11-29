@@ -1,0 +1,96 @@
+body{
+
+    background-color:#f5ca84;
+}
+form{
+
+
+}
+
+label{
+color: #083b44;
+
+}
+input{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     border-radius: 1rem;
+
+}
+
+textarea{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     border-radius: 1rem;
+
+}
+
+
+button{
+
+ color: #083b44;
+ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ border-radius: 1rem;
+
+}
+
+select{
+ border-radius: 1rem;
+ background-color: rgb(236, 201, 149);
+ color: #083b44;
+ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+form{
+     background-color: rgb(185, 216, 216);
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+h1{
+color: #083b44;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+h4{
+color: #083b44;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h2{
+color: #083b44;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+ul{
+
+}
+
+li{
+
+}
+
+p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+label{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+nav{
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.Entry{
+ background-color: rgb(185, 216, 216);
+}
+
+.About{
+  background-color: rgb(185, 216, 216);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.reasons{
+  
+  border-radius: 1rem;
+}
