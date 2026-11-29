@@ -50,6 +50,7 @@ form{
      background-color: rgb(185, 216, 216);
      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
      border-radius: 1rem;
+     margin-bottom: 1rem;
 }
 
 h1{
@@ -66,20 +67,25 @@ color: #083b44;
 font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
-#Main-nav ul{
+#Main-Nav ul{
   list-style-type: none;
   margin: 0;
   padding: 0;
-  background-color:  #f5ca84;
+
 }
 
-#Main-nav li {
+#Main-Nav li {
 
   list-style-type: none;
 
 }
+.MainLinks{
 
- #Main-nav a{
+    display: flex;
+     margin: 0;
+     gap: 1rem;
+}
+ #Main-Nav a{
  display: block;
  color: #083b44;
  text-align: center;
@@ -88,7 +94,7 @@ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 
 }
 
-#Main-nav a:hover{
+#Main-Nav a:hover{
   background-color: aliceblue;
 }
 
@@ -100,14 +106,21 @@ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     display: none;
     position: absolute;
     min-width: 1rem;
-    padding: 1rem;
+    left: 0;
     top:100%;
-    
+    background-color: #e0ddd6;
+    border-radius: 0cap;
 
+}
+
+.navMenu > ul li a{
+   text-align: left;
+   padding: 1rem;
 }
 
 .navMenu:hover > ul{
   display: block;
+
 }
 p{
     color: #083b44;
@@ -120,7 +133,7 @@ label{
 
 nav{
 font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-
+margin-bottom: 1rem;
 }
 
 
@@ -128,6 +141,9 @@ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
   padding: 1rem;
  background-color: rgb(185, 216, 216);
  border-radius: 1rem;
+ margin-bottom: 1rem;
+ gap: 1rem;
+
 }
 
 .About{
@@ -136,6 +152,7 @@ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
   background-color: rgb(185, 216, 216);
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
   border-radius: 1rem;
+  margin-bottom: 1rem;
 
 }
 
@@ -148,4 +165,5 @@ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 
 #Search{
     size: 1rem;
+    margin-bottom: 1rem;
 }
