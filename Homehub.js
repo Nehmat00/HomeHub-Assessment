@@ -33,7 +33,8 @@ const mockDATA = [
         Steps: "paint",
         Cost: "67",
         Time: "26",
-        Featured: false
+        Featured: false,
+        warning: "Gas",
     }
    
 ];
@@ -58,6 +59,15 @@ const Featured = document.getElementById("Featured");
  mockDATA.forEach(function(data){
   if (data.Category === "LifeHacks"){
     LifeHacks.appendChild(CreateCard(data));
+  }
+
+  });
+
+
+ mockDATA.forEach(function(data){
+  if (data.warning){
+    const warning = document.createElement('p')
+    warning.textContent = '⚠️ DO NOT ATTEMPT PROJECT YOURSELF' + data.warning
   }
 
   });
