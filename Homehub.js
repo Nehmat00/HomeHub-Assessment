@@ -51,30 +51,33 @@ const mockDATA = [
 
 const Projects = document.getElementById("Projects");
 function CreateCard(data){
- mockDATA.forEach((data){
+
    const card = document.createElement("article")
    card.className = "card-list";
    const title = document.createElement("h2");
    title.textContent = data.Title;
+   card.appendChild(title);
 
    const Category = document.createElement("p");
-
+   Category.textContent = "Category: " + data.Category;
    const Subcategory = document.createElement("p");
-
+   Subcategory.textContent = "Sub-Category: " +  data.Subcategory;
    const Description = document.createElement("p");
-
+   Description.textContent =  "Description: " +  data.Description;
    const Materials = document.createElement("p");
-
+   Materials.textContent = "Materials: " +  data.Materials;
    const Steps = document.createElement("p");
-
+   Steps.textContent =  "Instructions: " +  data.Steps;
    const Cost = document.createElement("p");
-
+   Cost.textContent = "£: " +  data.Cost;
    const Time = document.createElement("p");
+   Time.textContent = "Time: " + data.Time;
+   
+     return card; 
 
-   });
+   }
 
-   return card; 
- }
+   
   mockDATA.forEach(function(data){
     Projects.appendChild(CreateCard(data));
 });
