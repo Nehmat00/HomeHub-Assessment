@@ -7,8 +7,8 @@ Homehub is a website where users can share their own tips or browse tips from ot
 
 | Day | Task | Completion |
 |---|---|---|
-| Sun 29 |F01 basic testing basic css and html and java mock data readme created and tables| |
-| Mon 30|F02 and F03| |
+| Sun 29 |F01 and F02 basic testing basic css and html and java mock data readme created and tables|Done|
+| Mon 30| F03| |
 | Tue Dec 1|F04 and F06  | |
 | Wed Dec 2 |F08 and F12|  |
 | Thu Dec 3| F13|  |
@@ -39,5 +39,8 @@ Homehub is a website where users can share their own tips or browse tips from ot
 | F01 |About page displays  | About page displays | Displays correctly and easily readable | Pass |
 | F01 |Safety warning  | Safety warning displays with appropriate warning | Displays correctly | Pass |
 | F02 |Category browsing  |Click the category links leading to that category  | Links take you to that section with appropriate cards  |Pass |
-| F02 |Sub-Category browsing  |Click the sub-category link only show that specific subcategory  | Works filters the data from that section |Pass |
+| F02 |Search Bar filtering |Click the sub-category link only show that specific subcategory  | Works filters the data from that section | |
+| F03 |Search Bar filtering |Click the sub-category link only show that specific subcategory  | Works filters the data from that section | |
+| F03 |Search Bar filtering |Click the sub-category link only show that specific subcategory  | Works filters the data from that section | |
+| F03 | Search Bar filtering |Click the sub-category link only show that specific subcategory  | Works filters the data from that section | |
 

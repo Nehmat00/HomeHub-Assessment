@@ -1,68 +1,203 @@
 const mockDATA = [
+   
     {
         id: 1,
-        Title: "Paint a room",
-        Category: "LifeHacks",
-        Subcategory: "Storage",
-        Description: "painting",
-        Materials: "paint",
-        Steps: "paint",
-        Cost: "67",
-        Time: "26",
-        Featured: false
+        Title: "Refit kitchen cupboards",
+        Category: "Projects",
+        Subcategory: "Kitchen",
+        Description: "Replace old cupboard doors and handles",
+        Materials: "Doors, handles, screws, screwdriver",
+        Steps: "Remove old doors, measure, fit new hinges, attach doors",
+        Cost: "120",
+        Time: "180",
+        Featured: true
     },
     {
         id: 2,
-        Title: "Paint a fence",
+        Title: "Install a new kitchen light",
         Category: "Projects",
         Subcategory: "Kitchen",
-        Description: "painting",
-        Materials: "paint",
-        Steps: "paint",
-        Cost: "67",
-        Time: "26",
-        Featured: true
-    },
-
-       {
-        id: 2,
-        Title: "Paint a fence",
-        Category: "Projects",
-        Subcategory: "Bathroom",
-        Description: "painting",
-        Materials: "paint",
-        Steps: "paint",
-        Cost: "67",
-        Time: "26",
-        Featured: true
-    },
-
-       {
-        id: 2,
-        Title: "Paint a fence",
-        Category: "Projects",
-        Subcategory: "Kitchen",
-        Description: "painting",
-        Materials: "paint",
-        Steps: "paint",
-        Cost: "67",
-        Time: "26",
-        Featured: true
+        Description: "Swap an old ceiling light for an LED fitting",
+        Materials: "LED light fitting, qualified electrician",
+        Steps: "Choose the fitting, hire an electrician, agree the price, check the work is signed off",
+        Cost: "85",
+        Time: "60",
+        Featured: false,
+        warning: "Electrical"
     },
     {
         id: 3,
-        Title: "Paint a door",
+        Title: "Re-grout bathroom tiles",
+        Category: "Projects",
+        Subcategory: "Bathroom",
+        Description: "Remove old grout and refresh tile joints",
+        Materials: "Grout, grout rake, sponge, sealant",
+        Steps: "Rake out old grout, clean, apply new grout, wipe and seal",
+        Cost: "25",
+        Time: "120",
+        Featured: true
+    },
+    {
+        id: 4,
+        Title: "Replace a bathroom tap",
+        Category: "Projects",
+        Subcategory: "Bathroom",
+        Description: "Fit a new mixer tap on the basin",
+        Materials: "Mixer tap, adjustable spanner, PTFE tape",
+        Steps: "Turn off water, remove old tap, fit new tap, test for leaks",
+        Cost: "45",
+        Time: "90",
+        Featured: false
+    },
+    {
+        id: 5,
+        Title: "Build a living room shelf unit",
+        Category: "Projects",
+        Subcategory: "Living Room",
+        Description: "Wall-mounted shelving for books and ornaments",
+        Materials: "Planks, brackets, wall plugs, drill, spirit level",
+        Steps: "Mark positions, drill holes, fix brackets, mount shelves",
+        Cost: "60",
+        Time: "120",
+        Featured: false
+    },
+    {
+        id: 6,
+        Title: "Gas fire service and clean",
+        Category: "Projects",
+        Subcategory: "Living Room",
+        Description: "Annual service of a gas fire",
+        Materials: "Gas Safe registered engineer",
+        Steps: "Book a Gas Safe engineer, agree the price, get the certificate",
+        Cost: "90",
+        Time: "45",
+        Featured: false,
+        warning: "Gas"
+    },
+    {
+        id: 7,
+        Title: "Build a raised garden bed",
+        Category: "Projects",
+        Subcategory: "Garden",
+        Description: "Wooden raised bed for vegetables",
+        Materials: "Timber boards, screws, soil, drill",
+        Steps: "Cut boards, assemble frame, position, fill with soil",
+        Cost: "75",
+        Time: "150",
+        Featured: true
+    },
+    {
+        id: 8,
+        Title: "Lay a garden path",
+        Category: "Projects",
+        Subcategory: "Garden",
+        Description: "Stepping stone path across the lawn",
+        Materials: "Paving slabs, sand, spade, rubber mallet",
+        Steps: "Mark the route, dig, add sand, lay slabs, level",
+        Cost: "9",
+        Time: "240",
+        Featured: false
+    },
+
+
+    {
+        id: 9,
+        Title: "Paint a bedroom wall",
+        Category: "DIY",
+        Subcategory: "Painting",
+        Description: "Refresh a feature wall with emulsion",
+        Materials: "Paint, roller, tray, masking tape, dust sheet",
+        Steps: "Cover floor, tape edges, apply two coats, remove tape",
+        Cost: "35",
+        Time: "120",
+        Featured: true
+    },
+    {
+        id: 10,
+        Title: "Paint a garden fence",
+        Category: "DIY",
+        Subcategory: "Painting",
+        Description: "Weatherproof fence paint",
+        Materials: "Fence paint, brush, sandpaper",
+        Steps: "Brush off dirt, sand, apply two coats",
+        Cost: "28",
+        Time: "180",
+        Featured: false
+    },
+    {
+        id: 11,
+        Title: "Fix a squeaky door hinge",
         Category: "DIY",
         Subcategory: "Repairs",
-        Description: "painting",
-        Materials: "paint",
-        Steps: "paint",
-        Cost: "67",
-        Time: "26",
-        Featured: false,
-        warning: "Gas",
+        Description: "Stop a door squeaking",
+        Materials: "Lubricant spray, cloth, screwdriver",
+        Steps: "Remove the hinge pin, clean, lubricate, refit",
+        Cost: "5",
+        Time: "15",
+        Featured: false
+    },
+    {
+        id: 12,
+        Title: "Repair a hole in plasterboard",
+        Category: "DIY",
+        Subcategory: "Repairs",
+        Description: "Patch a small hole in a wall",
+        Materials: "Filler, filling knife, sandpaper, primer",
+        Steps: "Clean the hole, apply filler, sand smooth, prime and paint",
+        Cost: "12",
+        Time: "60",
+        Featured: false
+    },
+    {
+        id: 13,
+        Title: "Make a wooden step stool",
+        Category: "DIY",
+        Subcategory: "Carpentry",
+        Description: "Simple two-step stool from pine",
+        Materials: "Pine boards, wood glue, screws, saw",
+        Steps: "Cut pieces, sand, glue and screw together, finish with varnish",
+        Cost: "150",
+        Time: "300",
+        Featured: true
+    },
+
+ 
+    {
+        id: 14,
+        Title: "Use shoe organisers for storage",
+        Category: "LifeHacks",
+        Subcategory: "Storage",
+        Description: "Over-the-door organiser for cleaning supplies",
+        Materials: "Over-the-door shoe organiser",
+        Steps: "Hang on the door, sort items into pockets",
+        Cost: "8",
+        Time: "10",
+        Featured: false
+    },
+    {
+        id: 15,
+        Title: "Vinegar spray for glass",
+        Category: "LifeHacks",
+        Subcategory: "Cleaning",
+        Description: "Streak-free window and mirror cleaner",
+        Materials: "White vinegar, water, spray bottle",
+        Steps: "Mix equal parts, spray, wipe with a microfibre cloth",
+        Cost: "2",
+        Time: "5",
+        Featured: true
+    },
+    {
+        id: 16,
+        Title: "Label your fuse box",
+        Category: "LifeHacks",
+        Subcategory: "Other",
+        Description: "Make it easy to find the right switch in an emergency",
+        Materials: "Label maker or masking tape, pen",
+        Steps: "Switch each fuse off one at a time, note what stops, label it",
+        Cost: "3",
+        Time: "30",
+        Featured: false
     }
-   
 ];
 
 const Featured = document.getElementById("Featured");
