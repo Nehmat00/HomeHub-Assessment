@@ -32,15 +32,16 @@ Homehub is a website where users can share their own tips or browse tips from ot
 
 ## Testing 
 
-| Feature ID | What is being tested | Expected result | Actual result | Pass/Fail |
+| Feature ID | What is being tested | Expected result | Actual result with test | Pass/Fail |
 |------------|----------------------|-----------------|---------------|-----------|
-| F01 | Open the page and scroll to Featured | One card is shown for each item in the data array | Cards don't show on the website | Pass |
-| F01 |Useful entry points  | Entry points such as browse projects works | Submit tips and life hacks not responding |Pass  |
-| F01 |About page displays  | About page displays | Displays correctly and easily readable | Pass |
+| F01 | Open the page and scroll to Featured | One card is shown for each item in the data array | Cards Display on website successfully | Pass |
+| F01 |Useful entry points  | Entry points such as browse projects works | Submit tips and life hacks responding now when clicked|Pass  |
+| F01 |About page displays  | About page displays | Displays correctly and easily readable when Homehub.html is opened| Pass |
 | F01 |Safety warning  | Safety warning displays with appropriate warning | Displays correctly | Pass |
 | F02 |Category browsing  |Click the category links leading to that category  | Links take you to that section with appropriate cards  |Pass |
-| F02 |Search Bar filtering |Click the sub-category link only show that specific subcategory  | Works filters the data from that section | |
-| F03 |Search Bar filtering |Click the sub-category link only show that specific subcategory  | Works filters the data from that section | |
-| F03 |Search Bar filtering |Click the sub-category link only show that specific subcategory  | Works filters the data from that section | |
-| F03 | Search Bar filtering |Click the sub-category link only show that specific subcategory  | Works filters the data from that section | |
+| F02 |Sub-Category browsing  |Click the sub-category links filter for subcategory | clicking link filters main category successfully  |Pass |
+| F03 |Search Bar filtering | |  | |
+| F03 |Search Bar filtering |  | | |
+| F03 |Search Bar filtering |  |  | |
+| F03 |Search Bar filtering |  | | |
 
