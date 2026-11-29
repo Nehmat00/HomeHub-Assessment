@@ -96,7 +96,11 @@ nav{
 font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 
 }
+.dropdown{
 
+    position: relative;
+
+}
 .Entry{
  background-color: rgb(185, 216, 216);
 }
