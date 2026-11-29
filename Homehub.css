@@ -14,12 +14,14 @@ color: #083b44;
 input{
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
      border-radius: 1rem;
+     border-width: 0cap;
 
 }
 
 textarea{
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
      border-radius: 1rem;
+     border-width: 0cap;
 
 }
 
@@ -29,20 +31,22 @@ button{
  color: #083b44;
  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
  border-radius: 1rem;
-
+ border-width: 0cap;
 }
 
 select{
  border-radius: 1rem;
- background-color: #f5ca84;
+ background-color: #ffffff;
  color: #083b44;
  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ border-width: 0cap;
 
 }
 
 form{
      background-color: rgb(185, 216, 216);
      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     border-radius: 1rem;
 }
 
 h1{
@@ -77,6 +81,7 @@ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
  color: #083b44;
  text-align: center;
  text-decoration: none;
+ 
 
 }
 
@@ -94,6 +99,7 @@ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     min-width: 130px;
     padding: 12px 16px;
     top:100%;
+    
 
 }
 
@@ -114,18 +120,25 @@ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 
 }
 
+
 .Entry{
  background-color: rgb(185, 216, 216);
+ border-radius: 1rem;
 }
 
 .About{
   color: #083b44;
   background-color: rgb(185, 216, 216);
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  border-radius: 1rem;
 
 }
 
 .reasons{
   
   border-radius: 1rem;
+  
 }
+
+
+
