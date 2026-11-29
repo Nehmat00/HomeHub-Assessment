@@ -39,5 +39,5 @@ Homehub is a website where users can share their own tips or browse tips from ot
 | F01 |About page displays  | About page displays | Displays correctly and easily readable | Pass |
 | F01 |Safety warning  | Safety warning displays with appropriate warning | Displays correctly | Pass |
 | F02 |Category browsing  |Click the category links leading to that category  | Links take you to that section with appropriate cards  |Pass |
-| F02 |Sub-Category browsing  |Click the sub-category link only show that specific subcategory  |  |  |
+| F02 |Sub-Category browsing  |Click the sub-category link only show that specific subcategory  | Works filters the data from that section |Pass |
 

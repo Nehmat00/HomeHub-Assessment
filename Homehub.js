@@ -3,7 +3,7 @@ const mockDATA = [
         id: 1,
         Title: "Paint a room",
         Category: "LifeHacks",
-        Subcategory: "Painting",
+        Subcategory: "Storage",
         Description: "painting",
         Materials: "paint",
         Steps: "paint",
@@ -15,7 +15,33 @@ const mockDATA = [
         id: 2,
         Title: "Paint a fence",
         Category: "Projects",
-        Subcategory: "Painting",
+        Subcategory: "Kitchen",
+        Description: "painting",
+        Materials: "paint",
+        Steps: "paint",
+        Cost: "67",
+        Time: "26",
+        Featured: true
+    },
+
+       {
+        id: 2,
+        Title: "Paint a fence",
+        Category: "Projects",
+        Subcategory: "Bathroom",
+        Description: "painting",
+        Materials: "paint",
+        Steps: "paint",
+        Cost: "67",
+        Time: "26",
+        Featured: true
+    },
+
+       {
+        id: 2,
+        Title: "Paint a fence",
+        Category: "Projects",
+        Subcategory: "Kitchen",
         Description: "painting",
         Materials: "paint",
         Steps: "paint",
@@ -27,7 +53,7 @@ const mockDATA = [
         id: 3,
         Title: "Paint a door",
         Category: "DIY",
-        Subcategory: "Painting",
+        Subcategory: "Repairs",
         Description: "painting",
         Materials: "paint",
         Steps: "paint",
@@ -65,11 +91,13 @@ const Featured = document.getElementById("Featured");
 
 
 document.addEventListener('click', (e) => {
-  const link = e.target.closest("[data-category]")
+  const link = e.target.closest("[data-category]");
+  if (!link) return;
   const SelectedSubCategory = link.dataset.subcategory
   const SelectedCategory =  link.dataset.category
   const matches = mockDATA.filter(function(data) {
-    return data.Category === SelectedSubCategory
+    return data.Category === SelectedCategory &&
+     (!SelectedSubCategory || data.Subcategory === SelectedSubCategory);
 });
 
  const container = document.getElementById(SelectedCategory);
