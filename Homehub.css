@@ -18,6 +18,7 @@ input{
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
      border-radius: 1rem;
      border-width: 0cap;
+    
 
 }
 
@@ -47,10 +48,12 @@ select{
 }
 
 form{
+    
      background-color: rgb(185, 216, 216);
      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
      border-radius: 1rem;
      margin-bottom: 1rem;
+     padding: 20px;
 }
 
 h1{
@@ -68,6 +71,7 @@ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 #Main-Nav ul{
+  flex-wrap: wrap;
   list-style-type: none;
   margin: 0;
   padding: 0;
@@ -100,6 +104,7 @@ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 
 .navMenu{
     position: relative;
+    flex-wrap: wrap;
 }
 
 .navMenu > ul {
@@ -138,12 +143,17 @@ margin-bottom: 1rem;
 
 
 .Entry{
+  flex-wrap: wrap;
+  display: flex;
   padding: 1rem;
  background-color: rgb(185, 216, 216);
  border-radius: 1rem;
  margin-bottom: 1rem;
  gap: 1rem;
 
+}
+html{
+  scroll-behavior: smooth;
 }
 
 .About{
@@ -166,4 +176,19 @@ margin-bottom: 1rem;
 #Search{
     size: 1rem;
     margin-bottom: 1rem;
+}
+
+.Disclaimer{
+     flex-wrap: wrap;
+  display: flex;
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+}
+
+
+.reasons{
+     flex-wrap: wrap;
+  display: flex;
+  margin-bottom: 1rem;
+  margin-top: 1rem;
 }
