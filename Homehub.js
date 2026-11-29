@@ -46,6 +46,22 @@ const Featured = document.getElementById("Featured");
 
   });
 
+  const DIY = document.getElementById("DIY");
+ mockDATA.forEach(function(data){
+  if (data.Category === DIY){
+    DIY.appendChild(CreateCard(data));
+  }
+
+  });
+
+  const LifeHacks = document.getElementById("Life Hacks");
+ mockDATA.forEach(function(data){
+  if (data.Category === LifeHacks){
+    LifeHacks.appendChild(CreateCard(data));
+  }
+
+  });
+
 const Projects = document.getElementById("Projects");
 function CreateCard(data){
 
