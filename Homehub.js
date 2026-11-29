@@ -70,12 +70,13 @@ document.addEventListener('click', (e) => {
 
 function Subcategories(data){
  if(data.Subcategory in ["Painting", "Repairs", "Carpentry"]){
-
+    return "DIY";
  } else if(data.Subcategory in ["Kitchen", "Bathroom", "Living Room", "Garden"]){
-
+     return "Projects";
  }else if (data.Subcategory in ["Storage", "Cleaning", "Other"]){
-
- }
+    return "Life Hacks";
+ } 
+  return null;
 } 
 
 const Projects = document.getElementById("Projects");
