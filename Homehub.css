@@ -59,18 +59,20 @@ color: #083b44;
 font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
-ul{
+#Main-nav ul{
   list-style-type: none;
   margin: 0;
   padding: 0;
   background-color:  #f5ca84;
 }
-ul li {
- float: left;
+
+#Main-nav li {
+
+  list-style-type: none;
 
 }
 
- li a{
+ #Main-nav a{
  display: block;
  color: #083b44;
  text-align: center;
@@ -78,11 +80,26 @@ ul li {
 
 }
 
-  li a:hover{
+#Main-nav a:hover{
   background-color: aliceblue;
 }
 
+.navMenu{
+    position: relative;
+}
 
+.navMenu > ul {
+    display: none;
+    position: absolute;
+    min-width: 130px;
+    padding: 12px 16px;
+    top:100%;
+
+}
+
+.navMenu:hover > ul{
+  display: block;
+}
 p{
     color: #083b44;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -96,11 +113,7 @@ nav{
 font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 
 }
-.dropdown{
 
-    position: relative;
-
-}
 .Entry{
  background-color: rgb(185, 216, 216);
 }
