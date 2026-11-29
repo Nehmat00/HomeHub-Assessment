@@ -53,7 +53,7 @@ const mockDATA = [
 
 const Featured = document.getElementById("Featured");
  mockDATA.forEach(function(data){
-  if (Featured === true){
+  if (data.Featured === true){
     Featured.appendChild(CreateCard(data));
   }
 
