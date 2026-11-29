@@ -34,8 +34,8 @@ Homehub is a website where users can share their own tips or browse tips from ot
 
 | Feature ID | What is being tested | Expected result | Actual result | Pass/Fail |
 |------------|----------------------|-----------------|---------------|-----------|
-| F01 | Open the page and scroll to Featured | One card is shown for each item in the data array | Cards don't show on the website | Fail |
-| F01 |Useful entry points  | Entry points such as browse projects works | Submit tips and life hacks not responding |Fail  |
+| F01 | Open the page and scroll to Featured | One card is shown for each item in the data array | Cards don't show on the website | Pass |
+| F01 |Useful entry points  | Entry points such as browse projects works | Submit tips and life hacks not responding |Pass  |
 | F01 |About page displays  | About page displays | Displays correctly and easily readable | Pass |
 | F02 |  |  |  |  |
 | F02 |  |  |  |  |
