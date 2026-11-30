@@ -376,7 +376,7 @@ function Section(id, items){
 
 }
 
-const MobileToggle = document.getElementById ("Top-Nav");
+const MobileToggle = document.getElementById ("mobile-menu");
 const MainLinks =  document.querySelector(".MainLinks");
 
     MobileToggle.addEventListener("click", function(){
