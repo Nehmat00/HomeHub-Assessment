@@ -307,14 +307,19 @@ function CreateCard(data){
 const order = document.getElementById("Sort-Cost")
 
 function SortCosts(){
-    const list = mockDATA;
+    const list = [...mockDATA];
     if (order.value === "ascending"){
           list.sort(function(a, b) {return a.Cost - b.Cost;});
           Section("Featured", list)
     } else if (order.value === "descending"){
          list.sort(function(a, b) {return  b.Cost - a.Cost;});
          Section("Featured", list)
+
+    } else if(order.value === "No-filter"){
+        
     }
+
+    return list;
 
 }
 order.addEventListener("change",  SortCosts);
