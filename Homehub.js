@@ -305,10 +305,16 @@ function CreateCard(data){
 });
 
 function SortCosts(){
-    const mockDATA.sort(function(card1, card2){
+    if (order.value === "ascending"){
+          const mockDATA.sort(function(a, b) => {return a.cost - b.cost})
+    } else if (order.value === "descending"){
+         const mockDATA.sort(function(a, b) => {return b.cost - a.cost})
+
+    }
+
+}
+
         if (card1.Cost > card2.Cost) return 1;
         else if (card2.Cost > card1.Cost) return 1;
         else return 0;
-    });
 
-}
