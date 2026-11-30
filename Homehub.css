@@ -178,6 +178,13 @@ html{
     margin-bottom: 1rem;
 }
 
+#SearchResults{
+    size: 1rem;
+    margin-bottom: 1rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #083b44;
+}
+
 .Disclaimer{
   gap: 1rem;
   flex-wrap: wrap;

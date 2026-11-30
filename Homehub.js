@@ -306,18 +306,22 @@ function CreateCard(data){
 
 const SearchResults = document.getElementById("SearchResults");
 const Searchbar =  document.getElementById("Search");
-const SearchRegex = /^[a-zA-Z0-9\s\-']+$/
+const SearchRegex = /^[a-zA-Z0-9\s\-']+$/;
 
- if (term === " "){
-    SearchResults.textContent = "";
-    return;
- }
+
 
 function SearchCards(){
     const term = Searchbar.value.toLowerCase()
+        if (term === ""){
+    SearchResults.textContent = "";
+    return;
+ }
      if(!SearchRegex.test(term)){
     SearchResults.textContent = "Invalid search item";
     return;
+
+ 
+
  }
  const matches = mockDATA.filter(function(data){
     return data.Title.toLowerCase().includes(term) ||   data.Category.toLowerCase().includes(term) || 
@@ -327,6 +331,7 @@ function SearchCards(){
   
  });
   Section("SearchResults", matches);
+ 
 
 };
 
