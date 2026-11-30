@@ -376,12 +376,10 @@ function Section(id, items){
 
 }
 
+const MobileToggle = document.getElementById ("Top-Nav");
+const MainLinks =  document.getElementById(".MainLinks");
 
-function MobileNavigation (){
-    const links = document.getElementById("MyLinks")
-    if (links.style.display === "block"){
-        links.style.display = "none";
-    } else{
-         links.style.display = "block";
-    }
-}
+    MobileToggle.addEventListener("click", function(){
+       MainLinks.classList.toggle("open");
+    });
+    
