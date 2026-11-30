@@ -306,7 +306,7 @@ function CreateCard(data){
 
 const order = document.getElementById("Sort-Cost")
 
-function SortCosts(a, b){
+function SortCosts(){
     const list = mockDATA;
     if (order.value === "ascending"){
           list.sort(function(a, b) {return a.cost - b.cost});
