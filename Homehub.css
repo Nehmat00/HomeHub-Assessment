@@ -213,8 +213,6 @@ html{
 
   #mobile-menu{
     display: none;
-    top: 60px;
-    left: 0;
     text-align: center;
   }
 
@@ -223,7 +221,9 @@ html{
   #mobile-menu{
     display: block;
   }
+
   
+
   .MainLinks{
     display: none;
     flex-direction: column;
@@ -250,5 +250,21 @@ position: absolute;
 right: 0;
 top: 0;
 }
+
+.navMenu > ul {
+    display: none;
+    position: static;
+    min-width: 1rem;
+    padding: 0;
+    border-radius: 0cap;
+
+}
+
+.navMenu > ul li a{
+   text-align: center;
+   padding: 1rem;
+}
+
+
 
 }
