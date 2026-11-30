@@ -252,6 +252,12 @@ html{
    padding: 1rem;
 }
 
+.navMenu.open > ul{
+   display: block;
+  
+}
+
+
 .navMenu:hover > ul{
   display: block;
 
