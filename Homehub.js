@@ -304,17 +304,28 @@ function CreateCard(data){
   
 });
 
-function SortCosts(){
-    if (order.value === "ascending"){
-          const mockDATA.sort(function(a, b) => {return a.cost - b.cost})
-    } else if (order.value === "descending"){
-         const mockDATA.sort(function(a, b) => {return b.cost - a.cost})
+const order = document.getElementById("Sort-Cost")
 
+function SortCosts(a, b){
+    if (order.value === "ascending"){
+          const mockDATA.sort(function(a, b) =>  a.cost - b.cost);
+          Section(mockDATA)ss
+    } else if (order.value === "descending"){
+         const mockDATA.sort(function(a, b) =>  b.cost - a.cost);
+         Section(mockDATA)
+    }else if (order.value === "No-filter"){
+        return;
     }
 
 }
 
-        if (card1.Cost > card2.Cost) return 1;
-        else if (card2.Cost > card1.Cost) return 1;
-        else return 0;
+function Section(id, items){
 
+ const container = document.getElementById(id);
+ container.textContent = "";
+ items.forEach(function(data) {
+  
+   container.appendChild(CreateCard(data));
+   });
+
+}
