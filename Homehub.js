@@ -309,14 +309,15 @@ const order = document.getElementById("Sort-Cost")
 function SortCosts(){
     const list = mockDATA;
     if (order.value === "ascending"){
-          list.sort(function(a, b) {return a.cost - b.cost});
-          Section(list)
+          list.sort(function(a, b) {return a.Cost - b.Cost;});
+          Section("Featured", list)
     } else if (order.value === "descending"){
-         list.sort(function(a, b) {return  b.cost - a.cost});
-         Section(list)
+         list.sort(function(a, b) {return  b.Cost - a.Cost;});
+         Section("Featured", list)
     }
 
 }
+order.addEventListener("change",  SortCosts);
 
 function Section(id, items){
 
