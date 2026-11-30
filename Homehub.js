@@ -306,6 +306,7 @@ function CreateCard(data){
 
 const SearchResults = document.getElementById("SearchResults");
 const Searchbar =  document.getElementById("Search");
+const SearchRegex = /^[a-zA-Z0-9\s\-']+$/
 function SearchCards(result){
     const term = result.toLowerCase()
  const matches = mockDATA.filter(function(data){
@@ -315,9 +316,13 @@ function SearchCards(result){
 
   
  });
+
+ if(term === '' || !SearchRegex.test(term)){
+    SearchResults.textContent = "Invalid search item"
+ }
  Section("SearchResults", matches)
 
- Searchbar.addEventListener("change", SearchCards)
+ Searchbar.addEventListener("input", SearchCards)
 
 };
 
