@@ -40,10 +40,11 @@ Homehub is a website where users can share their own tips or browse tips from ot
 | F01 |Safety warning  | Safety warning displays with appropriate warning | Displays correctly | Pass |
 | F02 |Category browsing  |Click the category links leading to that category  | Links take you to that section with appropriate cards  |Pass |
 | F02 |Sub-Category browsing  |Click the sub-category links filter for subcategory | clicking link filters main category successfully  |Pass |
-| F03 |Search Bar filtering | |  | |
-| F03 |Search Bar filtering |  | | |
-| F03 |Search Bar filtering |  |  | |
-| F03 |Search Bar filtering |  | | |
+| F03 |Search Bar filtering |Search "PAINT" in capitals |Displays cards with key term paint  |Pass |
+| F03 |Search Bar filtering |Search "123" (numbers only)  |List stays as it is |Pass |
+| F03 |Search Bar filtering |Search "120" (Valid cost and time search)  |Works shows cards with a cost or time equal to 120 |Pass |
+| F03 |Search Bar filtering |Search empty text   |List stays as it is   |Pass |
+| F03 |Search Bar filtering | Search "zzz"  |List stays as it is  |Pass |
 | F04 |Filter Costs |Filter Costs Ascending | Clicked filter sorts costs in seperate division in ascending order |Pass|
 | F04 |Filter Costs  |Filter Costs Descending  |Clicked filter sorts costs in seperate division in descending order |Pass|
 | F04 |Filter Costs|No filter applied (unsort cards)  |Clicked filter unsorts cards in division |Pass|

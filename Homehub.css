@@ -210,3 +210,18 @@ html{
   padding: 1rem;
 
 }
+
+@media (max-width: 800px){
+  .navbar{
+    display: none;
+    flex-direction: column;
+    top: 60px;
+    left: 0;
+    text-align: center;
+  }
+
+  .navbar a
+{
+  margin: 10px 0;
+}
+}
