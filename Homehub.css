@@ -211,19 +211,29 @@ html{
 
 }
 
-@media (max-width: 800px){
-  .navbar{
-    display: none;
-    flex-direction: column;
+  #mobile-menu{
+    display: block;
     top: 60px;
     left: 0;
     text-align: center;
   }
+  
+@media (max-width: 800px){
 
-  .navbar a
-{
-  margin: 10px 0;
-}
+  .MainLinks{
+    display: none;
+    flex-direction: column;
+    margin: 10px 0;
+   
+  }
+
+
+   .MainLinks.open{
+    display: flex;
+   
+  }
+
+
 
 .topnav a:hover{
   background-color: white;
