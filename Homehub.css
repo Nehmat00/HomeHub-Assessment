@@ -212,14 +212,18 @@ html{
 }
 
   #mobile-menu{
-    display: block;
+    display: none;
     top: 60px;
     left: 0;
     text-align: center;
   }
-  
+
 @media (max-width: 800px){
 
+  #mobile-menu{
+    display: block;
+  }
+  
   .MainLinks{
     display: none;
     flex-direction: column;
