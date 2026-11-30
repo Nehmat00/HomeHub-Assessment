@@ -224,4 +224,17 @@ html{
 {
   margin: 10px 0;
 }
+
+.topnav a:hover{
+  background-color: white;
+  color: black;
+}
+.topnav a.icon{
+background: black;
+display: block;
+position: absolute; 
+right: 0;
+top: 0;
+}
+
 }

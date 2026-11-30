@@ -375,3 +375,13 @@ function Section(id, items){
    });
 
 }
+
+
+function MobileNavigation (){
+    const links = document.getElementById("MyLinks")
+    if (links.style.display === "block"){
+        links.style.display = "none";
+    } else{
+         links.style.display = "block";
+    }
+}
