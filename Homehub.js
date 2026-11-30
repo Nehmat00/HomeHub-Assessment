@@ -307,20 +307,24 @@ function CreateCard(data){
 const SearchResults = document.getElementById("SearchResults");
 const Searchbar =  document.getElementById("Search");
 const SearchRegex = /^[a-zA-Z0-9\s\-']+$/
+
+ 
+
 function SearchCards(result){
     const term = result.toLowerCase()
+     if(term === '' || !SearchRegex.test(term)){
+    SearchResults.textContent = "Invalid search item"
+ }
  const matches = mockDATA.filter(function(data){
     return data.title.toLowerCase().includes(term) ||   data.Category.toLowerCase().includes(term) || 
     data.Subcategory.toLowerCase().includes(term) || data.Description.toLowerCase().includes(term) || 
-    data.Cost.includes(term) || data.Time.includes(term);
+    String(data.Cost).includes(term) || String(data.Time).includes(term);
 
   
  });
 
- if(term === '' || !SearchRegex.test(term)){
-    SearchResults.textContent = "Invalid search item"
- }
- Section("SearchResults", matches)
+
+ Section("SearchResults", matches);
 
  Searchbar.addEventListener("input", SearchCards)
 
