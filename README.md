@@ -48,5 +48,7 @@ Homehub is a website where users can share their own tips or browse tips from ot
 | F04 |Filter Costs |Filter Costs Ascending | Clicked filter sorts costs in seperate division in ascending order |Pass|
 | F04 |Filter Costs  |Filter Costs Descending  |Clicked filter sorts costs in seperate division in descending order |Pass|
 | F04 |Filter Costs|No filter applied (unsort cards)  |Clicked filter unsorts cards in division |Pass|
-
+| F08 |Navigation | Full navigation bar visible, menu button hidden |Drop down menu hover works can click subcategories and main categories | Pass |
+| F08 |Navigation | Menu opens when  menu clicked (Mobile)| Menu opens when mobile menu clicked |Pass|
+| F08 |Navigation | Sub-Menus open when main category clicked (Mobile)| |  |
 
