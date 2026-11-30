@@ -304,6 +304,21 @@ function CreateCard(data){
   
 });
 
+const SearchResults = "SearchResults"
+function SearchCards(){
+ const matches = mockDATA.filter(function(data){
+    matches.title.toLowerCase()
+    matches.Category.toLowerCase()
+    matches.Subcategory.toLowerCase()
+    matches.Description.toLowerCase()
+  
+ });
+
+};
+
+
+
+
 const order = document.getElementById("Sort-Cost")
 
 function SortCosts(){
