@@ -304,15 +304,20 @@ function CreateCard(data){
   
 });
 
-const SearchResults = "SearchResults"
-function SearchCards(){
+const SearchResults = document.getElementById("SearchResults");
+const Searchbar =  document.getElementById("Search");
+function SearchCards(result){
+    const term = result.toLowerCase()
  const matches = mockDATA.filter(function(data){
-    matches.title.toLowerCase()
-    matches.Category.toLowerCase()
-    matches.Subcategory.toLowerCase()
-    matches.Description.toLowerCase()
+    return data.title.toLowerCase().includes(term) ||   data.Category.toLowerCase().includes(term) || 
+    data.Subcategory.toLowerCase().includes(term) || data.Description.toLowerCase().includes(term) || 
+    data.Cost.includes(term) || data.Time.includes(term);
+
   
  });
+ Section("SearchResults", matches)
+
+ Searchbar.addEventListener("change", SearchCards)
 
 };
 
