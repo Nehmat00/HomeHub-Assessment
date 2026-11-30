@@ -378,8 +378,14 @@ function Section(id, items){
 
 const MobileToggle = document.getElementById ("mobile-menu");
 const MainLinks =  document.querySelector(".MainLinks");
+const MainNav =  document.querySelector("Main-nav");
 
-    MobileToggle.addEventListener("click", function(){
+    MobileToggle.addEventListener("mouseenter", function(){
        MainLinks.classList.toggle("open");
     });
+
+      MainNav.addEventListener("mouseleave", function(){
+       MainLinks.classList.remove("open");
+    });
+    
     

@@ -238,19 +238,6 @@ html{
   }
 
 
-
-.topnav a:hover{
-  background-color: white;
-  color: black;
-}
-.topnav a.icon{
-background: black;
-display: block;
-position: absolute; 
-right: 0;
-top: 0;
-}
-
 .navMenu > ul {
     display: none;
     position: static;
@@ -263,6 +250,11 @@ top: 0;
 .navMenu > ul li a{
    text-align: center;
    padding: 1rem;
+}
+
+.navMenu:hover > ul{
+  display: block;
+
 }
 
 
