@@ -44,4 +44,8 @@ Homehub is a website where users can share their own tips or browse tips from ot
 | F03 |Search Bar filtering |  | | |
 | F03 |Search Bar filtering |  |  | |
 | F03 |Search Bar filtering |  | | |
+| F04 |Filter Costs |Filter Costs Ascending |  | |
+| F04 |Filter Costs  |Filter Costs Descending  | | |
+| F04 |Filter Costs|No filter applied (unsort cards)  |  | |
+
 

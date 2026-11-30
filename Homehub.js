@@ -303,3 +303,12 @@ function CreateCard(data){
   }
   
 });
+
+function SortCosts(){
+    const mockDATA.sort(function(card1, card2){
+        if (card1.Cost > card2.Cost) return 1;
+        else if (card2.Cost > card1.Cost) return 1;
+        else return 0;
+    });
+
+}
