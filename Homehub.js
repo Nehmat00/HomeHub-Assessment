@@ -384,13 +384,18 @@ const MainLinks =  document.querySelector(".MainLinks");
        MainLinks.classList.toggle("open");
 
     });
-           const subMenu = link.querySelector("ul")
-    document.querySelectorAll(".navMenu").forEach(function(data)){
-          data.addEventListener("click", function(e){
+
+
+    const subMenu = link.querySelector("ul")
+    document.querySelectorAll(".navMenu").forEach(function(link){
+          link.addEventListener("click", function(e){
+        if (window.innerWidth <= 800){
            e.preventDefault();
-           link.classList.toggle(subMenu-open)
-        })
-    }
+           link.parentElement.classList.toggle("open") 
+        }
+    
+        });
+    });
  
     
     
