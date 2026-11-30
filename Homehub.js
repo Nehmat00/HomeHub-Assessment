@@ -308,27 +308,33 @@ const SearchResults = document.getElementById("SearchResults");
 const Searchbar =  document.getElementById("Search");
 const SearchRegex = /^[a-zA-Z0-9\s\-']+$/
 
- 
+ if (term === " "){
+    SearchResults.textContent = "";
+    return;
+ }
 
-function SearchCards(result){
-    const term = result.toLowerCase()
-     if(term === '' || !SearchRegex.test(term)){
-    SearchResults.textContent = "Invalid search item"
+function SearchCards(){
+    const term = Searchbar.value.toLowerCase()
+     if(!SearchRegex.test(term)){
+    SearchResults.textContent = "Invalid search item";
+    return;
  }
  const matches = mockDATA.filter(function(data){
-    return data.title.toLowerCase().includes(term) ||   data.Category.toLowerCase().includes(term) || 
+    return data.Title.toLowerCase().includes(term) ||   data.Category.toLowerCase().includes(term) || 
     data.Subcategory.toLowerCase().includes(term) || data.Description.toLowerCase().includes(term) || 
     String(data.Cost).includes(term) || String(data.Time).includes(term);
 
   
  });
-
-
- Section("SearchResults", matches);
-
- Searchbar.addEventListener("input", SearchCards)
+  Section("SearchResults", matches);
 
 };
+
+
+
+ Searchbar.addEventListener("input", SearchCards);
+
+
 
 
 
