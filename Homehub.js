@@ -386,12 +386,12 @@ const MainLinks =  document.querySelector(".MainLinks");
     });
 
 
-    const subMenu = link.querySelector("ul")
     document.querySelectorAll(".navMenu").forEach(function(link){
-          link.addEventListener("click", function(e){
+         const subMenu = link.querySelector("ul")
+          subMenu.addEventListener("click", function(e){
         if (window.innerWidth <= 800){
            e.preventDefault();
-           link.parentElement.classList.toggle("open") 
+           subMenu.parentElement.classList.toggle("open") 
         }
     
         });
