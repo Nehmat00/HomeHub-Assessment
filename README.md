@@ -8,7 +8,7 @@ Homehub is a website where users can share their own tips or browse tips from ot
 | Day | Task | Completion |
 |---|---|---|
 | Sun 29 |F01 and F02 basic testing basic css and html and java mock data readme created and tables|Done|
-| Mon 30| F03 and F04| |
+| Mon 30| F03 and F04 with basic testing basic|Done|
 | Tue Dec 1|F06 F08| |
 | Wed Dec 2 |F12 |  |
 | Thu Dec 3| F13|  |
@@ -36,7 +36,6 @@ Homehub is a website where users can share their own tips or browse tips from ot
 |------------|----------------------|-----------------|---------------|-----------|
 | F01 | Open the page and scroll to Featured | One card is shown for each item in the data array | Cards Display on website successfully | Pass |
 | F01 |Useful entry points  | Entry points such as browse projects works | Submit tips and life hacks responding now when clicked|Pass  |
-| F13 |About page displays  | About page displays | Displays correctly and easily readable when Homehub.html is opened| Pass |
 | F01 |Safety warning  | Safety warning displays with appropriate warning | Displays correctly | Pass |
 | F02 |Category browsing  |Click the category links leading to that category  | Links take you to that section with appropriate cards  |Pass |
 | F02 |Sub-Category browsing  |Click the sub-category links filter for subcategory | clicking link filters main category successfully  |Pass |
@@ -52,3 +51,4 @@ Homehub is a website where users can share their own tips or browse tips from ot
 | F08 |Navigation | Menu opens when  menu clicked (Mobile)| Menu opens when mobile menu clicked |Pass|
 | F08 |Navigation | Sub-Menus open when main category clicked (Mobile)| |  |
 
+| F13 |About page displays  | About page displays | Displays correctly and easily readable when Homehub.html is opened| Pass |

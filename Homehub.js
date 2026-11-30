@@ -380,9 +380,17 @@ const MobileToggle = document.getElementById ("mobile-menu");
 const MainLinks =  document.querySelector(".MainLinks");
 
  MobileToggle.addEventListener("click", function(){
-       MainLinks.classList.toggle("open");
-    });
 
+       MainLinks.classList.toggle("open");
+
+    });
+           const subMenu = link.querySelector("ul")
+    document.querySelectorAll(".navMenu").forEach(function(data)){
+          data.addEventListener("click", function(e){
+           e.preventDefault();
+           link.classList.toggle(subMenu-open)
+        })
+    }
  
     
     
