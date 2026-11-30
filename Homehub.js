@@ -387,11 +387,11 @@ const MainLinks =  document.querySelector(".MainLinks");
 
 
     document.querySelectorAll(".navMenu").forEach(function(option){
-         const subMenu = option.querySelector("ul")
+         const subMenu = option.querySelector("a")
           subMenu.addEventListener("click", function(e){
         if (window.innerWidth <= 800){
            e.preventDefault();
-           option.parentElement.classList.toggle("open") 
+           option.classList.toggle("open") 
         }
     
         });
