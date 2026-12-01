@@ -403,6 +403,7 @@ const Submit = document.querySelector("Submit")
 const CategorySelect  = document.getElementById("CategorySelect")
 const SubCategorySelect  = document.getElementById("Sub-Category")
 const submitForm = document.getElementById("SubmitForm")
+const Disclaimer = document.getElementById("Disclaimer")
 
 
 submitForm.addEventListener('submit', (e) =>{
@@ -433,9 +434,12 @@ submitForm.addEventListener('submit', (e) =>{
 
         };
 
+        if (!DisclaimerSelect.value() === ""){
+             newProject.DisclaimerSelect = Disclaimer
+        };
         mockDATA.push(newProject);
 
         submitForm.reset();
-})
+});
 
 
