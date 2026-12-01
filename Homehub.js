@@ -401,7 +401,7 @@ const MainLinks =  document.querySelector(".MainLinks");
     
 
 const CategorySelect  = document.getElementById("CategorySelect");
-const SubCategorySelect  = document.getElementById("Sub-Category");
+const SubCategorySelect  = document.getElementById("SubCategorySelect");
 const submitForm = document.getElementById("SubmitForm");
 const PromptText = document.getElementById('PromptText');
 const PromptText2 = document.getElementById('PromptText2');
@@ -413,14 +413,14 @@ const SortedSubcategories = {
         };
 
       function SubcategoryForm(category){
-        SubCategorySelect.textContent = "Choose an appropriate subcategory";
+        SubCategorySelect.textContent = "";
            
          const selection = SortedSubcategories[category];
          selection.forEach(function(name){
            const option = document.createElement("option");
             option.value = name;
             option.textContent = name;
-            subCategorySelect.appendChild(option);
+            SubCategorySelect.appendChild(option);
          });
 
          }
@@ -436,11 +436,11 @@ submitForm.addEventListener('submit', (e) =>{
         const category = CategorySelect.value;
         const subcategory = SubCategorySelect.value;
         const Description = document.getElementById('Desc').value;
-        const Materials = document.getElementById('MaterialsI').value;
-        const Steps = document.getElementById('StepsI').value;
-        const Cost = Number(document.getElementById('CostI').value);
-        const Time = Number(document.getElementById('TimeI').value);
-        const Disclaimer = document.getElementById('DisclaimerSelection');
+        const Materials = document.getElementById('MaterialsInput').value;
+        const Steps = document.getElementById('StepsInput').value;
+        const Cost = Number(document.getElementById('CostInput').value);
+        const Time = Number(document.getElementById('TimeInput').value);
+        const Disclaimer = document.getElementById('DisclaimerSelect');
        
       
 
