@@ -478,7 +478,7 @@ submitForm.addEventListener('submit', (e) =>{
 
 
 const accept = document.getElementById("SubmitContact").value;
-const form = document.getElementById("#Contact form").value;
+const form = document.getElementById("UserContact").value;
 const ContactFormPrompt = document.getElementById("ContactFormPrompt");
 const EmailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const NameRegex = /^[a-zA-Z\s\']+$/;
@@ -503,6 +503,7 @@ form.addEventListener("submit", (e) =>{
     ContactFormPrompt.textContent = "Either enter a reason or select one";
      return;
   }
-
-
+ 
+  ContactFormPrompt.textContent = "Thank you for contacting us! we will get back to you shortly (DEMO ONLY)";
+  form.reset();
 });
