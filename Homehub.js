@@ -434,13 +434,15 @@ submitForm.addEventListener('submit', (e) =>{
 
         };
 
-         if (Title === ' '|| Description === ' '||Materials === ' '||Steps === ' '||Cost === ' '|| Time === ' '){
-             PromptText.textContent = 'Please fill in relevant fields'
+         if (Title === ' '|| Description === ' '||Materials === ' '||Steps === ' '||Cost === 0 || Time === 0 || isNaN(Time) || isNaN(Cost)){
+             PromptText.textContent = 'Please fill in relevant fields or check time and cost values'
          };
 
         if (!DisclaimerSelect.value() === ""){
              newProject.DisclaimerSelect = Disclaimer
         };
+
+        
 
      
         mockDATA.push(newProject);
