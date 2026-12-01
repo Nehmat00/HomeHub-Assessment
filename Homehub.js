@@ -415,7 +415,7 @@ const SortedSubcategories = {
       function SubcategoryForm(category){
         SubCategorySelect.textContent = "";
            
-         const selection = SortedSubcategories[category];
+         const selection = SortedSubcategories[category] || [];
          selection.forEach(function(name){
            const option = document.createElement("option");
             option.value = name;
@@ -436,16 +436,16 @@ submitForm.addEventListener('submit', (e) =>{
         const category = CategorySelect.value;
         const subcategory = SubCategorySelect.value;
         const Description = document.getElementById('Desc').value;
-        const Materials = document.getElementById('MaterialsInput').value;
-        const Steps = document.getElementById('StepsInput').value;
-        const Cost = Number(document.getElementById('CostInput').value);
-        const Time = Number(document.getElementById('TimeInput').value);
-        const Disclaimer = document.getElementById('DisclaimerSelect');
+        const Materials = document.getElementById('Materials').value;
+        const Steps = document.getElementById('Steps').value;
+        const Cost = Number(document.getElementById('Cost').value);
+        const Time = Number(document.getElementById('Time').value);
+        const warning = document.getElementById('DisclaimerSelect').value;
        
       
 
 
-         if (Title === ' '|| Description === ' '||Materials === ' '||Steps === ' '||Cost === 0 || Time === 0 || isNaN(Time) || isNaN(Cost)){
+         if (Title === ' '|| subcategory === ' '||category === ' '||Description === ' '||Materials === ' '||Steps === ' '||Cost === 0 || Time === 0 || isNaN(Time) || isNaN(Cost)){
              PromptText.textContent = 'Please fill in relevant fields or check time and cost values'
              PromptText2.textContent = 'Time and cost must be numbers above 0'
              
@@ -454,7 +454,7 @@ submitForm.addEventListener('submit', (e) =>{
     
           
             const newProject = {
-            id: mockDATA.Length + 1,
+            id: mockDATA.length + 1,
             Title: Title,
             Category: category,
             Subcategory: subcategory,
@@ -469,8 +469,8 @@ submitForm.addEventListener('submit', (e) =>{
 
         };
 
-            if (Disclaimer !== ""){
-             newProject.Disclaimer = Disclaimer;
+            if (warning !== ""){
+             newProject.warning = warning;
         };
         
 

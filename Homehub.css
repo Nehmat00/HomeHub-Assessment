@@ -209,7 +209,22 @@ html{
   border-radius: 1rem;
   padding: 1rem;
 
+
+
 }
+
+#PromptText{
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #083b44;
+}
+
+
+#PromptText2{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #083b44;
+  
+}
+
 
   #mobile-menu{
     display: none;
@@ -266,3 +281,4 @@ html{
 
 
 }
+
