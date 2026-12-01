@@ -119,68 +119,69 @@
     <h2>Submit Form</h2>
     <form>
     
-     <div id = "FormTitle">
-     <label for="TipName">Title:</label>
+     <div >
+     <label for="TipName">Title</label>
      <input  type = "text" id = "TipName">
      </div>
 
-     <div id = "Category"> 
-      <label for="Category">Category:</label>
+     <div > 
+      <label for="CategorySelect">Category</label>
      <select id = "CategorySelect">
        <option value = "">Choose a Category</option>
-       <option>Home Projects</option>
-       <option>DIY</option>
-       <option>Life Hacks</option>
+       <option value = "Projects">Home Projects</option>
+       <option value = "DIY" >DIY</option>
+       <option value = "LifeHacks">Life Hacks</option>
      </select>
      </div>
 
-      <div id = "Sub-Category"> 
-      <label for="Sub-Category">Sub-Category:</label>
-     <select>
+      <div > 
+      <label for="SubCategorySelect">Sub-Category</label>
+     <select id = "SubCategorySelect">
        <option value = "">Choose a Sub-Category</option>
      </select>
      </div>
 
-    <div id = "FormDesc">
+    <div >
      <label for="Desc">Description</label>
      <textarea  type = "input" id = "Desc" placeholder = "Give a description of this project.."></textarea>
     </div>
 
-      <div id = "Materials">
+      <div>
      <label for="Materials">Materials</label>
      <textarea  type = "input" id = "Materials" placeholder = "Enter materials.."></textarea>
     </div>
 
-       <div id = "Steps">
+       <div id = >
      <label for="Steps">Steps</label>
      <textarea  type = "input" id = "Steps" placeholder = "Enter step by step process.."></textarea>
     </div>
 
-     <div id = "Cost">
+     <div id = >
      <label for="Cost">Cost</label>
      <input type = "number" id = "Cost" placeholder = "Enter total cost.">
     </div>
 
-     <div id = "Time">
+     <div >
      <label for="Time">Time</label>
      <input  type = "number" id = "Time" placeholder = "Enter total time..">
     </div>
            
     
     <h4>Certain projects marked with a (⚠️) require a professional do not under any circumstances attempt these type of projects yourself </h4>
-       <div id = "Disclaimer"> 
+       <div > 
     <select id = "DisclaimerSelect">
-        <label for="Disclaimer">Warning:</label>
+        <label for="DisclaimerSelect">Warning:</label>
        <option value = "">No warning needed </option>
-       <option >⚠️Electricity </option>
-       <option>⚠️Gas</option>
-       <option>⚠️Chemicals</option>
-       <option>⚠️Structural</option>
+       <option value = "Electricity">⚠️Electricity </option>
+       <option value = "Gas">⚠️Gas</option>
+       <option value = "Chemicals">⚠️Chemicals</option>
+       <option value = "Structural">⚠️Structural</option>
      </select>
      </div>
 
  <button type = "submit" id = "SubmitForm">Submit</button>
 <div id = "PromptText"></div>
+<div id = "PromptText2"></div>
 
 <div  id = "Contact">
     
@@ -188,24 +189,24 @@
     <form>
 
     <div id = "UserContact">
-         <label for="technical">Name:</label>
-        <input type = "text" placeholder = "Enter your name.."> 
-        <label for="technical">Email:</label>
-        <input type = "text" placeholder = "youremail@gmail.com.."> 
+         <label for="Name">Name:</label>
+        <input id = "Name" type = "text" placeholder = "Enter your name.."> 
+        <label for="Email">Email:</label>
+        <input id = "Email" type = "text" placeholder = "youremail@gmail.com.."> 
 
          
         <div id = "ContactSelect"> 
     <select id = "ContactOptions">
        <option value = "">Other </option>
-       <option>Technical issue </option>
-       <option>Help</option>
-       <option>Suggestion</option>
-       <option>Account</option>
+       <option value = "Technical">Technical issue </option>
+       <option value = "Help">Help</option>
+       <option value = "Suggestion">Suggestion</option>
+       <option value = "Account">Account</option>
      </select>
      </div>
 
 
-      <label for = "other">Other</label>
+      <label for = "other">Other:</label>
     <textarea type = "text" id = "other" placeholder="Please state your reason"></textarea>  
     </div>
    

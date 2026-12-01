@@ -415,8 +415,9 @@ submitForm.addEventListener('submit', (e) =>{
         const Steps = document.getElementById('Steps').value();
         const Cost = document.getElementById('Cost').value();
         const Time = document.getElementById('Time').value();
-        const Featured = document.getElementById('Featured').value();
-        const DisclaimerSelect = document.getElementById('Disclaimer').value();
+        const Disclaimer = document.getElementById('Disclaimer').value();
+        const PromptText = document.getElementById('PromptText').value();
+         const PromptText2 = document.getElementById('PromptText2').value();
 
         const newProject = {
             id: mockDATA.Length + 1,
@@ -428,24 +429,27 @@ submitForm.addEventListener('submit', (e) =>{
             Steps: document.getElementById('Steps').value(),
             Cost: document.getElementById('Cost').value(),
             Time : document.getElementById('Time').value(),
-            Featured : document.getElementById('Featured').value(),
-            DisclaimerSelect: document.getElementById('Disclaimer').value(),
-
+            Featured : false
+            
+         
 
         };
 
          if (Title === ' '|| Description === ' '||Materials === ' '||Steps === ' '||Cost === 0 || Time === 0 || isNaN(Time) || isNaN(Cost)){
              PromptText.textContent = 'Please fill in relevant fields or check time and cost values'
+             PromptText2.textContent = 'Time and cost must be numbers above 0'
+             
          };
 
-        if (!DisclaimerSelect.value() === ""){
-             newProject.DisclaimerSelect = Disclaimer
+        if (!warning.value() === ""){
+             newProject.Disclaimer = Disclaimer;
         };
 
         
 
      
         mockDATA.push(newProject);
+        document.getElementById(category).appendChild(CreateCard(newProject))
 
         submitForm.reset();
 });
