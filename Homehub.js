@@ -519,16 +519,19 @@ let likedCounter = 0;
 let liked = false;
 function likes(){
 
+like.textContent = `🩶 ${likedCounter}`;
 };
 
-like.addEventListener(function(like) => {
-  if(liked = false){
+like.addEventListener(click,() => {
+  if(liked){
+    liked = false;
     likedCounter -= 1;
-   like.textContent = `❤️ + ${likedCounter}`;
+   like.textContent = `❤️ ${likedCounter}`;
   };
-  elif (like = true){
+  elif (liked){
+    liked = true;
     likedCounter += 1;
-     like.textContent = `🩶 + ${likedCounter}`;
+     like.textContent = `🩶 ${likedCounter}`;
   };
 
 
@@ -536,4 +539,4 @@ like.addEventListener(function(like) => {
 });
 
 
-  document.body.appendChild(like)
+  document.body.appendChild(like);
