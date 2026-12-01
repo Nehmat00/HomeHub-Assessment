@@ -57,3 +57,5 @@ Homehub is a website where users can share their own tips or browse tips from ot
 | F06 |Submission form |card should be added to the website with the matching details | works displays card with appropriate details|Pass|
 | F06 |Submission form |user can select a warning which displays (if theres no warning no warning should display)| Warning function works no warning displayed if no warning is selected|Pass|
 | F13 |About page displays  | About page displays | Displays correctly and easily readable when Homehub.html is opened| Pass |
+| F13 |Contact Form | | |  |
+| F13 |Contact Form | | |  |

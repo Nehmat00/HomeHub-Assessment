@@ -477,5 +477,29 @@ submitForm.addEventListener('submit', (e) =>{
 });
 
 
+const name = document.getElementById("Name").value;
+const email = document.getElementById("Email").value;
+const other = document.getElementById("other").value;
+const reasons = document.getElementById("ContactOptions").value;
+const accept = document.getElementById("SubmitContact").value;
+const form = document.getElementById("UserContact").value;
+const ContactFormPrompt = document.getElementById("ContactFormPrompt");
+const EmailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const NameRegex = /^[a-zA-Z\s\']+$/;
+
+form.addEventListener("submit", fucntion(e) =>{
+   e.preventDefault();
+  if (name.length < 2 !NameRegex.test(name)){
+      ContactFormPrompt.textContent = "Name must be 2 characters or longer";
+  }
+
+  if (email.length < 2 || !EmailRegex.test(email)){
+      ContactFormPrompt.textContent = "Invalid email address";
+  }
+
+  if (!(other.length <= 0 && reason.value == "")){
+    ContactFormPrompt.textContent = "Either enter a reason or select one";
+  }
 
 
+});
