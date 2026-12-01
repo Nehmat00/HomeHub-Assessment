@@ -286,17 +286,42 @@ function CreateCard(data){
    const Time = document.createElement("p");
    Time.textContent = "Time: " + data.Time;
    card.appendChild(Time);
-   like.textContent = " "
-   card.append(like);
+
   
   if (data.warning){
     const warning = document.createElement('p')
     warning.textContent = '⚠️ DO NOT ATTEMPT PROJECT YOURSELF: ' + data.warning
     card.appendChild(warning);
   }
-     return card; 
+    
+
+  const like = document.createElement('button');
+    let likedCounter = 0;
+    let liked = false;
+    like.textContent = `🩶 ${likedCounter}`;
+    like.addEventListener('click',() => {
+    if(liked){
+        liked = false;
+        likedCounter -= 1;
+    like.textContent = `🩶 ${likedCounter}`;
+    }
+    else{
+        liked = true;
+        likedCounter += 1;
+        like.textContent = `❤️ ${likedCounter}`;
+    }
+     
+})
+
+    card.appendChild(like);
+    return card; 
 
    }
+
+
+
+ 
+  
 
    
   mockDATA.forEach(function(data){
@@ -517,29 +542,3 @@ form.addEventListener("submit", (e) =>{
 });
 
 
-const like = document.createElement('button');
-let likedCounter = 0;
-let liked = false;
-function likes(){
-
-like.textContent = `🩶 ${likedCounter}`;
-};
-
-like.addEventListener(click,() => {
-  if(liked){
-    liked = false;
-    likedCounter -= 1;
-   like.textContent = `❤️ ${likedCounter}`;
-  }
-   else{
-    liked = true;
-    likedCounter += 1;
-    like.textContent = `🩶 ${likedCounter}`;
-  }
-
-
-
-});
-
-
-  document.body.appendChild(like);
