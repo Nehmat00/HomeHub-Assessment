@@ -59,3 +59,5 @@ Homehub is a website where users can share their own tips or browse tips from ot
 | F13 |About page displays  | About page displays | Displays correctly and easily readable when Homehub.html is opened| Pass |
 | F13 |Contact Form | | |  |
 | F13 |Contact Form | | |  |
+| F13 |Contact Form | | |  |
+| F13 |Contact Form | | |  |
