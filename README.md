@@ -52,7 +52,7 @@ Homehub is a website where users can share their own tips or browse tips from ot
 | F08 |Navigation | Sub-Menus open when main category clicked (Mobile)|Sub-Menus show can click desired subcategory |Pass|
 | F06 |Submission form |No fields inputted should show a display prompt | shows a message instructing user to enter details |Pass |
 | F06 |Submission form |Project sent displays when form is filled out with appropriate values and submitted| shows a project submitted message to user |Pass |
-| F06 |Submission form |Project should not allow numbers less than or equal to 0 for time and cost|allows for negative and 0 for numbers |Fail |
+| F06 |Submission form |Project should not allow numbers less than or equal to 0 for time and cost|Dosent allow null or negative numbers for either time or cost |Pass |
 | F06 |Submission form |card should show in matching category|card shows in matching category|Pass |
 | F06 |Submission form |card should be added to the website with the matching details | works displays card with appropriate details|Pass|
 | F06 |Submission form |user can select a warning which displays (if theres no warning no warning should display)| Warning function works no warning displayed if no warning is selected|Pass|
