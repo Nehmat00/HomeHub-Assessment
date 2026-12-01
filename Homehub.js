@@ -399,41 +399,38 @@ const MainLinks =  document.querySelector(".MainLinks");
  
     
     
-const Submit = document.querySelector("Submit")
-const CategorySelect  = document.getElementById("CategorySelect")
-const SubCategorySelect  = document.getElementById("Sub-Category")
-const submitForm = document.getElementById("SubmitForm")
-const Disclaimer = document.getElementById("Disclaimer")
-const Subcategories = 
+
+const CategorySelect  = document.getElementById("CategorySelect");
+const SubCategorySelect  = document.getElementById("Sub-Category");
+const submitForm = document.getElementById("SubmitForm");
+const PromptText = document.getElementById('PromptText');
+const PromptText2 = document.getElementById('PromptText2');
 
 
 
 submitForm.addEventListener('submit', (e) =>{
-        const Title = document.getElementById('Title').value();
-        const Category = categoryselect.value();
-        const Subcategory = subcategoryselect.value();
-        const Description = document.getElementById('Description').value();
-        const Materials = document.getElementById('Materials').value();
-        const Steps = document.getElementById('Steps').value();
-        const Cost = document.getElementById('Cost').value();
-        const Time = document.getElementById('Time').value();
-        const Disclaimer = document.getElementById('Disclaimer').value();
-        const PromptText = document.getElementById('PromptText');
-         const PromptText2 = document.getElementById('PromptText2');
-
+        const Title = document.getElementById('Title').value;
+        const category = CategorySelect.value;
+        const subcategory = SubCategorySelect.value;
+        const Description = document.getElementById('Description').value;
+        const Materials = document.getElementById('Materials').value;
+        const Steps = document.getElementById('Steps').value;
+        const Cost = Number(document.getElementById('Cost').value);
+        const Time = Number(document.getElementById('Time').value);
+        const Disclaimer = document.getElementById('Disclaimer');
+       
          const SortedSubcategories = {
             Projects: ["Living Room", "Bathroom", "Garden", "Kitchen"],
             DIY: ["Painting ", "Carpentry", "Repairs",],
             LifeHacks:  ["Carpentry", "Storage", "Other"],
-         }
+         };
 
          function SubcategoryForm(category){
         SubCategorySelect.textContent = "Choose an appropriate subcategory";
            
-         const selection = SortedSubcategories[category]
-
-         selection.forEach((name) =>{
-            document.createElement("option");
+         const selection = SortedSubcategories[category];
+         selection.forEach(function(name) =>{
+           const option = document.createElement("option");
             option.value = name;
             option.textContent = name;
             subCategorySelect.appendChild(option);
@@ -441,7 +438,6 @@ submitForm.addEventListener('submit', (e) =>{
 
          }
         
-         });
 
          CategorySelect.addEventListener("change", () =>{
                SubcategoryForm(CategorySelect.value)
