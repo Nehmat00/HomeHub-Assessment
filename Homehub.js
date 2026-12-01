@@ -443,7 +443,7 @@ submitForm.addEventListener('submit', (e) =>{
          if (Title === ' '|| subcategory === ' '||category === ' '||Description === ' '||Materials === ' '||Steps === ' '||Cost <= 0 || Time <= 0 || isNaN(Time) || isNaN(Cost)){
              PromptText.textContent = 'Please fill in relevant fields or check time and cost values'
              PromptText2.textContent = 'Time and cost must be numbers above 0'
-             
+             return; 
          };
 
     
