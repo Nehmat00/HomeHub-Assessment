@@ -418,8 +418,8 @@ submitForm.addEventListener('submit', (e) =>{
         const Cost = document.getElementById('Cost').value();
         const Time = document.getElementById('Time').value();
         const Disclaimer = document.getElementById('Disclaimer').value();
-        const PromptText = document.getElementById('PromptText').value();
-         const PromptText2 = document.getElementById('PromptText2').value();
+        const PromptText = document.getElementById('PromptText');
+         const PromptText2 = document.getElementById('PromptText2');
 
          const SortedSubcategories = {
             Projects: ["Living Room", "Bathroom", "Garden", "Kitchen"],
@@ -427,14 +427,16 @@ submitForm.addEventListener('submit', (e) =>{
             LifeHacks:  ["Carpentry", "Storage", "Other"],
          }
 
-         function SubcategoryForm(){
+         function SubcategoryForm(category){
         SubCategorySelect.textContent = "Choose an appropriate subcategory";
            
-         const selection = SortedSubcategories[x]
+         const selection = SortedSubcategories[category]
 
-         selection.forEach(() =>{
+         selection.forEach((name) =>{
             document.createElement("option");
-            SubCategorySelect.appendChild(selection);
+            option.value = name;
+            option.textContent = name;
+            subCategorySelect.appendChild(option);
          });
 
          }
@@ -442,7 +444,7 @@ submitForm.addEventListener('submit', (e) =>{
          });
 
          CategorySelect.addEventListener("change", () =>{
-               SubcategoryForm(categoryselect.value)
+               SubcategoryForm(CategorySelect.value)
          });
 
 
