@@ -286,6 +286,8 @@ function CreateCard(data){
    const Time = document.createElement("p");
    Time.textContent = "Time: " + data.Time;
    card.appendChild(Time);
+   like.textContent = " "
+   card.append(like);
   
   if (data.warning){
     const warning = document.createElement('p')
@@ -460,6 +462,7 @@ submitForm.addEventListener('submit', (e) =>{
             Cost: Cost,
             Time : Time,
             Featured : false
+        
             
 
         };
@@ -527,12 +530,12 @@ like.addEventListener(click,() => {
     liked = false;
     likedCounter -= 1;
    like.textContent = `❤️ ${likedCounter}`;
-  };
-  elif (liked){
+  }
+   else{
     liked = true;
     likedCounter += 1;
-     like.textContent = `🩶 ${likedCounter}`;
-  };
+    like.textContent = `🩶 ${likedCounter}`;
+  }
 
 
 
