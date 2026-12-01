@@ -428,12 +428,12 @@ submitForm.addEventListener('submit', (e) =>{
          }
 
          function SubcategoryForm(){
-        SubCategorySelect.textContent = " ";
+        SubCategorySelect.textContent = "Choose an appropriate subcategory";
            
          const selection = SortedSubcategories[x]
-         const y = selection.value()
-         selection.forEach((y) =>{
-            document.createElement("selection");
+
+         selection.forEach(() =>{
+            document.createElement("option");
             SubCategorySelect.appendChild(selection);
          });
 
@@ -442,7 +442,7 @@ submitForm.addEventListener('submit', (e) =>{
          });
 
          CategorySelect.addEventListener("change", () =>{
-               SubCategorySelect(categoryselect.value())
+               SubcategoryForm(categoryselect.value)
          });
 
 
