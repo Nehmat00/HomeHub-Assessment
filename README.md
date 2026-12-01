@@ -9,12 +9,12 @@ Homehub is a website where users can share their own tips or browse tips from ot
 |---|---|---|
 | Sun 29 |F01 and F02 basic testing basic css and html and java mock data readme created and tables|Done|
 | Mon 30| F03, F04, F08 with basic testing |Done|
-| Tue Dec 1|F06 and F12 with basic testing | |
-| Wed Dec 2 |F13 |  |
-| Thu Dec 3| Debugging finish readme documentation | |
-| Fri Dec 4|Final testing with proof | |
-| Sat Dec 5 |Prepare for submitting final checks| |
-| Sun Dec 6 |Submission| |
+| Tue Dec 1|F06, F12 and F06 with basic testing |Done |
+| Wed Dec 2 |Debugging finish readme documentation  |  |
+| Thu Dec 3| Final testing with proof  | |
+| Fri Dec 4| Prepare for submitting final checks | |
+| Sat Dec 5 |Submission| |
+
 
 
 ## Feature Justifications
@@ -56,8 +56,14 @@ Homehub is a website where users can share their own tips or browse tips from ot
 | F06 |Submission form |card should show in matching category|card shows in matching category|Pass |
 | F06 |Submission form |card should be added to the website with the matching details | works displays card with appropriate details|Pass|
 | F06 |Submission form |user can select a warning which displays (if theres no warning no warning should display)| Warning function works no warning displayed if no warning is selected|Pass|
+| F12 |Likes |Likes display on each card|works like button displays on every card |Pass|
+| F12 |Likes |Like cards individually like count:1 |works can indivually like updated count|Pass |
+| F12 |Likes |Unlike cards individually like count:0 |works can indivually unlike updated count |Pass |
+| F12 |Likes |all cards load unliked|works all cards initally load all unliked |Pass |
 | F13 |About page displays  | About page displays | Displays correctly and easily readable when Homehub.html is opened| Pass |
 | F13 |Contact Form | | |  |
 | F13 |Contact Form | | |  |
 | F13 |Contact Form | | |  |
 | F13 |Contact Form | | |  |
+
+

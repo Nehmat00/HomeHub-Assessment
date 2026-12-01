@@ -298,17 +298,17 @@ function CreateCard(data){
   const like = document.createElement('button');
     let likedCounter = 0;
     let liked = false;
-    like.textContent = `🩶 ${likedCounter}`;
+    like.textContent = `🩶 ${likedCounter} (DEMO) `;
     like.addEventListener('click',() => {
     if(liked){
         liked = false;
         likedCounter -= 1;
-    like.textContent = `🩶 ${likedCounter}`;
+    like.textContent = `🩶 ${likedCounter} (DEMO)`;
     }
     else{
         liked = true;
         likedCounter += 1;
-        like.textContent = `❤️ ${likedCounter}`;
+        like.textContent = `❤️ ${likedCounter} (DEMO)`;
     }
      
 })
@@ -499,7 +499,7 @@ submitForm.addEventListener('submit', (e) =>{
      
         mockDATA.push(newProject);
         document.getElementById(category).appendChild(CreateCard(newProject));
-        PromptText.textContent = 'Project successfully submitted';
+        PromptText.textContent = 'Project successfully submitted (DEMO ONLY no data is stored)';
         PromptText2.textContent = '';
         submitForm.reset();
         SubcategoryForm("");
@@ -537,7 +537,7 @@ form.addEventListener("submit", (e) =>{
      return;
   }
  
-  ContactFormPrompt.textContent = "Thank you for contacting us! we will get back to you shortly (DEMO ONLY)";
+  ContactFormPrompt.textContent = "Thank you for contacting us! we will get back to you shortly (DEMO ONLY no data is stored)";
   form.reset();
 });
 
