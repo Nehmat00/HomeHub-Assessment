@@ -483,7 +483,7 @@ const ContactFormPrompt = document.getElementById("ContactFormPrompt");
 const EmailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const NameRegex = /^[a-zA-Z\s\']+$/;
 
-form.addEventListener("submit", (e) =>{
+form.addEventListener("SubmitContact", (e) =>{
    e.preventDefault();
     const name = document.getElementById("Name").value;
     const email = document.getElementById("Email").value;
