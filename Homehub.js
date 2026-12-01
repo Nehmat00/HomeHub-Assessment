@@ -399,3 +399,31 @@ const MainLinks =  document.querySelector(".MainLinks");
  
     
     
+const Submit = document.querySelector("Submit")
+const CategorySelect  = document.getElementById("CategorySelect")
+const SubCategorySelect  = document.getElementById("Sub-Category")
+const submitForm = document.getElementById("SubmitForm")
+
+function displayCards(){
+
+}
+
+Submit.addEventListener('submit', (e) =>{
+      const Title = document.getElementsById('Title').value();
+       const Category = document.getElementsById('Category').value();
+        const Subcategory = document.getElementsById('Subcategory').value();
+        const Description = document.getElementsById('Description').value();
+        const Materials = document.getElementsById('Materials').value();
+         const Steps = document.getElementsById('Steps').value();
+          const Cost = document.getElementsById('Cost').value();
+            const Time = document.getElementsById('Time').value();
+        
+   
+    
+})
+
+
+submitForm.addEventListener('submit', function(e) {
+
+
+})

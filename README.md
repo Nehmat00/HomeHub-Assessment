@@ -8,14 +8,14 @@ Homehub is a website where users can share their own tips or browse tips from ot
 | Day | Task | Completion |
 |---|---|---|
 | Sun 29 |F01 and F02 basic testing basic css and html and java mock data readme created and tables|Done|
-| Mon 30| F03 and F04 with basic testing basic|Done|
-| Tue Dec 1|F06 F08| |
-| Wed Dec 2 |F12 |  |
-| Thu Dec 3| F13|  |
-| Fri Dec 4|Debugging finish readme documentation  | |
-| Sat Dec 5 |Final testing with proof | |
-| Sun Dec 6 |Prepare for submitting final checks| |
-| Mon Dec 7 |Submission | |
+| Mon 30| F03, F04, F08 with basic testing |Done|
+| Tue Dec 1|F06 and F12 with basic testing | |
+| Wed Dec 2 |F13 |  |
+| Thu Dec 3| Debugging finish readme documentation | |
+| Fri Dec 4|Final testing with proof | |
+| Sat Dec 5 |Prepare for submitting final checks| |
+| Sun Dec 6 |Submission| |
+
 
 ## Feature Justifications
 | Feature | Name | Why |
@@ -49,6 +49,5 @@ Homehub is a website where users can share their own tips or browse tips from ot
 | F04 |Filter Costs|No filter applied (unsort cards)  |Clicked filter unsorts cards in division |Pass|
 | F08 |Navigation | Full navigation bar visible, menu button hidden |Drop down menu hover works can click subcategories and main categories | Pass |
 | F08 |Navigation | Menu opens when  menu clicked (Mobile)| Menu opens when mobile menu clicked |Pass|
-| F08 |Navigation | Sub-Menus open when main category clicked (Mobile)| |  |
-
+| F08 |Navigation | Sub-Menus open when main category clicked (Mobile)|Sub-Menus show can click desired subcategory |Pass|
 | F13 |About page displays  | About page displays | Displays correctly and easily readable when Homehub.html is opened| Pass |

@@ -168,24 +168,18 @@
            
     
     <h4>Certain projects marked with a (⚠️) require a professional do not under any circumstances attempt these type of projects yourself </h4>
-     <div class = Disclaimer>
-    <label for="technical">⚠️Electricity</label>
-    <input type = "checkbox" id = "Electric">
-    <label for="Gas">⚠️Gas</label>
-    <input type = "checkbox" id = "Gas">
-    <label for="Chemicals">⚠️Chemicals</label>
-    <input type = "checkbox" id = "Chemicals">
-    <label for="Structural">⚠️Structural</label>
-    <input type = "checkbox" id = "Structural">
+       <div id = "Disclaimer"> 
+    <select id = "DisclaimerSelect">
+        <label for="Disclaimer">Warning:</label>
+       <option value = "">No warning needed </option>
+       <option >⚠️Electricity </option>
+       <option>⚠️Gas</option>
+       <option>⚠️Chemicals</option>
+       <option>⚠️Structural</option>
+     </select>
+     </div>
 
-    </div>
-    <button type = "submit" id = "AddTip">Add Tip</button>
-    </form>
-
-
-</div>
-
-
+ <button type = "submit" id = "SubmitForm">Submit</button>
 
 <div  id = "Contact">
     
@@ -197,18 +191,19 @@
         <input type = "text" placeholder = "Enter your name.."> 
         <label for="technical">Email:</label>
         <input type = "text" placeholder = "youremail@gmail.com.."> 
-    </div>
-        <div id = reasons class = "reasons">
-    <label for="technical">Technical issue</label>
-    <input type = "checkbox" id = "technical">
-    <label for="help">Help</label>
-    <input type = "checkbox" id = "help">
-    <label for="suggest">Suggestion</label>
-    <input type = "checkbox" id = "suggest">
-    <label for="account">Account</label>
-    <input type = "checkbox" id = "account">
+
+         
+        <div id = "ContactSelect"> 
+    <select id = "ContactOptions">
+       <option value = "">Other </option>
+       <option>Technical issue </option>
+       <option>Help</option>
+       <option>Suggestion</option>
+       <option>Account</option>
+     </select>
      </div>
-    <div>  
+
+
       <label for = "other">Other</label>
     <textarea type = "text" id = "other" placeholder="Please state your reason"></textarea>  
     </div>
