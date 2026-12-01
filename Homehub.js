@@ -408,22 +408,22 @@ function displayCards(){
 
 }
 
-Submit.addEventListener('submit', (e) =>{
-      const Title = document.getElementsById('Title').value();
-       const Category = document.getElementsById('Category').value();
+submitForm.addEventListener('submit', (e) =>{
+        const Title = document.getElementsById('Title').value();
+        const Category = document.getElementsById('Category').value();
         const Subcategory = document.getElementsById('Subcategory').value();
         const Description = document.getElementsById('Description').value();
         const Materials = document.getElementsById('Materials').value();
-         const Steps = document.getElementsById('Steps').value();
-          const Cost = document.getElementsById('Cost').value();
-            const Time = document.getElementsById('Time').value();
-        
-   
-    
+        const Steps = document.getElementsById('Steps').value();
+        const Cost = document.getElementsById('Cost').value();
+        const Time = document.getElementsById('Time').value();
+        const DisclaimerSelect = document.getElementById('Disclaimer').value();
+
+        const newProject = {
+
+        };
+
+        submitForm.reset();
 })
 
 
-submitForm.addEventListener('submit', function(e) {
-
-
-})
