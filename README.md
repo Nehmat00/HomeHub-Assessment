@@ -119,6 +119,13 @@ My original plan was to also include an extra two features:
 | Personal data collection|Low (High on live site)|High |Storing data securely following data protection(2018) and GDPR laws|  
 
 ## Legal and Ethical considerations
+- **Data collection:** With a live version the forms would collect data such as names and emails however this data will be stored securely to prevent breaches and follow the data protection (2018) law and GDPR.
+
+- Users can ask for their data to be removed and data will be collected with the users consent beforehand. Data will only be held for a certain amount of time. 
+
+ - **User-content:** Warning labels are included as some projects may involve handling of electricity, gas or chemicals or involve dangerous structural work.
+
+ - **Accessibility:** Form includes both mobile and desktop use. This platform uses a font and colours that are easily readable. Clear labels guide users on how to use the website such as error messages.
 
 ## Backend Proposal
 
