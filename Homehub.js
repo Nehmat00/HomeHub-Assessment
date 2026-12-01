@@ -426,13 +426,23 @@ submitForm.addEventListener('submit', (e) =>{
             DIY: ["Painting ", "Carpentry", "Repairs",],
             LifeHacks:  ["Carpentry", "Storage", "Other"],
          }
-           SubCategorySelect.textContent = " ";
+
+         function SubcategoryForm(){
+        SubCategorySelect.textContent = " ";
            
          const selection = SortedSubcategories[x]
          const y = selection.value()
          selection.forEach((y) =>{
             document.createElement("selection");
             SubCategorySelect.appendChild(selection);
+         });
+
+         }
+        
+         });
+
+         CategorySelect.addEventListener("change", () =>{
+               SubCategorySelect(categoryselect.value())
          });
 
 
