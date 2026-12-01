@@ -404,12 +404,14 @@ const CategorySelect  = document.getElementById("CategorySelect")
 const SubCategorySelect  = document.getElementById("Sub-Category")
 const submitForm = document.getElementById("SubmitForm")
 const Disclaimer = document.getElementById("Disclaimer")
+const Subcategories = 
+
 
 
 submitForm.addEventListener('submit', (e) =>{
         const Title = document.getElementById('Title').value();
-        const Category = document.getElementById('Category').value();
-        const Subcategory = document.getElementById('Subcategory').value();
+        const Category = categoryselect.value();
+        const Subcategory = subcategoryselect.value();
         const Description = document.getElementById('Description').value();
         const Materials = document.getElementById('Materials').value();
         const Steps = document.getElementById('Steps').value();
@@ -418,6 +420,13 @@ submitForm.addEventListener('submit', (e) =>{
         const Disclaimer = document.getElementById('Disclaimer').value();
         const PromptText = document.getElementById('PromptText').value();
          const PromptText2 = document.getElementById('PromptText2').value();
+
+         const SortedSubcategories = {
+            Projects: ["Living Room", "Bathroom", "Garden", "Kitchen"],
+            DIY: ["Painting ", "Carpentry", "Repairs",],
+            LifeHacks:  ["Carpentry", "Storage", "Other"],
+         }
+
 
         const newProject = {
             id: mockDATA.Length + 1,
@@ -431,7 +440,7 @@ submitForm.addEventListener('submit', (e) =>{
             Time : document.getElementById('Time').value(),
             Featured : false
             
-         
+       
 
         };
 
@@ -450,7 +459,8 @@ submitForm.addEventListener('submit', (e) =>{
      
         mockDATA.push(newProject);
         document.getElementById(category).appendChild(CreateCard(newProject))
-
+        PromptText.textContent = 'Project successfully submitted'
+        PromptText2.textContent = ''
         submitForm.reset();
 });
 
