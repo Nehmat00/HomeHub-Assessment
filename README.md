@@ -1,8 +1,31 @@
 # HomeHub-Assessment
 
 ## HomeHub Overview
-
 Homehub is a website where users can share their own tips or browse tips from others ranging from lifehacks to DIY to larger home projects. This website is aimed at homeowners or beginners that are interested in DIY projects.
+## Useful Features
+- Browsing tips ranging from Projects to life hacks to DIYS!
+- Users can browse by particular categories such as projects for kitches, bathrooms, living rooms or gardens. DIY projects such as painting, carpentry and helpful repairs. Life hacks for storage, cleaning and more!
+- Homehub is aimed at beginners looking for home projects! We have a sort cost feature that can help beginners find a project that may suit their budget. 
+- Users can like projects that they find useful. 
+
+## Installation Steps 
+- Download Zip file 
+- Extract Zip 
+- Click Homehub.HTML to open in your browser
+
+## About prototype
+- This prototype was built with javascript, CSS and html it is a frontend demo only and does not store any data in a database.
+- Prototype uses mock data (Created structure myself but used AI to generate sample entries. I reviewed and edited the generated entries before use.)
+- No data inputted is stored and disappears after a refresh. 
+## Safety Disclaimers
+- ⚠️ Disclaimer is displayed on certain projects that may cause harm if not handled by a professional.
+- These dangers involve: (Gas, Electricity, Structural work, Chemicals)
+
+## Plan adjustments
+My original plan was to also include an extra two features:
+- F16: Book-marking projects to save.
+- F05: A detailed page for each project 
+- Due to time constraints I was unable to implement these features and had to keep my scope tight therefore only focusing features I could implement in time. 
 ## Project Timeline
 
 | Day | Task | Completion |
@@ -67,3 +90,11 @@ Homehub is a website where users can share their own tips or browse tips from ot
 | F13 |Contact Form | | |  |
 
 
+## Legal and Ethical considerations
+
+## Backend Proposal
+
+
+## GIT evidence
+
+## AI Declaration
