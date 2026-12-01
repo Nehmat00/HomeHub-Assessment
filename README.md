@@ -43,15 +43,15 @@ My original plan was to also include an extra two features:
 ## Feature Justifications
 | Feature | Name | Why |
 |---|---|---|
-| F01 |Homepage| |
-| F02 |Category browsing  | |
-| F03|Keyword search  | |
-| F04 |Cost sort |  |
-| F06|Tip Submission |  |
-| F08|Navigation (Desktop and Mobile)  | |
-| F12 |Likes | |
-| F13 |About| |
-| F13 |Contact Form | |
+| F01 |Homepage|Informs users about the site and what its use is helpful for new users |
+| F02 |Category browsing  |Allows users to find projects based on type such as kitchens or bathrooms |
+| F03|Keyword search  |Users want to look for something specific searching is faster than scrolling through a category |
+| F04 |Cost sort |Finding a project within a users budget range  |
+| F06|Tip Submission |Sharing ideas platform is community-driven |
+| F08|Navigation (Desktop and Mobile) |For accesibility purposes increase in users some may use mobile devices instead of desktop|
+| F12 |Likes |Users can like useful tips to help other users |
+| F13 |About| Tells user information about the site before using it |
+| F13 |Contact Form |Allows users to communicate their concerns or suggest features |
 
 ## Testing 
 
@@ -84,11 +84,39 @@ My original plan was to also include an extra two features:
 | F12 |Likes |Unlike cards individually like count:0 |works can indivually unlike updated count |Pass |
 | F12 |Likes |all cards load unliked|works all cards initally load all unliked |Pass |
 | F13 |About page displays  | About page displays | Displays correctly and easily readable when Homehub.html is opened| Pass |
-| F13 |Contact Form | | |  |
-| F13 |Contact Form | | |  |
-| F13 |Contact Form | | |  |
-| F13 |Contact Form | | |  |
+| F13 |Contact Form |Empty fields display prompts | Displays messaging to check fields (name > 2 characters) or input appropriate number for cost and time |Pass  |
+| F13 |Contact Form |Form should accept correct format email | Displays prompt message to check email uses regex to verify email formatting| Pass |
+| F13 |Contact Form |Form should display acceptance message |Displays thank you message with (DEMO ONLY) | Pass |
+| F13 |Contact Form |User should be able to pick a reason from drop down or write their own or both cannot leave both blank |Works user can select other and write a reason or select from dropdown | Pass |
 
+### Testing with evidence
+| Feature ID | Feature name | Screenshot| 
+|------------|----------------------|---------------|
+| F01 |Homepage  | [Homepage](TestingEvidence/F01-Homepage.png) [entrypoints](TestingEvidence/F01-entrypoints.png) [entrypoints (clicked)](TestingEvidence/F01-entrypoints2.png) [warning](TestingEvidence/F01-warning.png)|
+| F02 |Category browsing |[ProjectsSubcategories](TestingEvidence/F02-ProjectSubcategories.png) [DIYSubcategories](TestingEvidence/F02-diySubcategories.png)  [LifehacksSubcategories](TestingEvidence/F02-lifehacksSubcategories.png)  [Projects](TestingEvidence/F02-Projects.png)  [DIY](TestingEvidence/F02-DIY.png) [Lifehacks](TestingEvidence/F02-lifehacks.png)    |
+| F03 |Search filter  |[Capitals](TestingEvidence/F03-capitals.png)  [Empty](TestingEvidence/F03-empty.png) [random numbers](TestingEvidence/F03-numbers.png)  [valid number](TestingEvidence/F03-numbers2.png) [letters](TestingEvidence/F03-letters.png)|
+| F04 |Cost filter  |[nofilter](TestingEvidence/F04-NoFilter.png)  [ascending](TestingEvidence/F04-ascend.png) [descending](TestingEvidence/F04-descend.png) |
+| F06 |Tip Submission  |[Cost=0](TestingEvidence/F06-Cost0.png) [NegativeCost](TestingEvidence/F06-CostNegative.png)  [Empty](TestingEvidence/F06-empty.png) [nowarning](TestingEvidence/F06-nowarning.png)  [success](TestingEvidence/F06-success.png) [warning](TestingEvidence/F06-warningcard.png)   |
+| F08 |Navigation  |[Desktop](TestingEvidence/F08-desktop.png)  [Mobile](TestingEvidence/F08-mobile.png) [Mobile(open)](TestingEvidence/F08-Mobile(open).png)     |
+| F12 |Likes  |[Nolikes](TestingEvidence/F12-nolikes.png)  [like](TestingEvidence/F12-Likeone.png) [likeMultiple](TestingEvidence/F12-Likemultiple.png) [unlike](TestingEvidence/F12-unlike.png)    |
+| F13 |About and contact  |[Empty](TestingEvidence/F13-Empty.png)  [InvalidEmail](TestingEvidence/F13-Invalidemail.png) [@abc123](TestingEvidence/F13-Invalidemail2.png) [Noreason](TestingEvidence/F13-Noreason.png)   [success](TestingEvidence/F13-success.png)  |
+
+
+
+
+
+
+## Risk asssesment 
+
+| Risk | Likelihood | Impact | Solution |
+|---|---|---|---|
+| Attempt dangerous projects without a professional |Medium  |High |Adding warning labels on cards to inform user |  
+| Accessiblity issues on mobile |Medium|High | Adding a nav bar for mobile users|  
+| Bug causing feature to break | Medium |High |Edge case testing with evidence of functionaility|  
+| Innapropriate content on site |Low (High on live site) |High |Adding a report function |  
+| Malicious input on forms or search terms |Medium  |High |Form validation using regex to check inputs against a set of characters avoid cross site scripting with textContent instead of innerHTML|  
+| Short amount of time for project |Medium| High|Keeping scope tight focusing on core features  |
+| Personal data collection|Low (High on live site)|High |Storing data securely following data protection(2018) and GDPR laws|  
 
 ## Legal and Ethical considerations
 
