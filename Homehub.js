@@ -436,6 +436,7 @@ submitForm.addEventListener('submit', (e) =>{
         const Cost = Number(document.getElementById('Cost').value);
         const Time = Number(document.getElementById('Time').value);
         const warning = document.getElementById('DisclaimerSelect').value;
+        
        
       
 
@@ -510,4 +511,21 @@ form.addEventListener("submit", (e) =>{
  
   ContactFormPrompt.textContent = "Thank you for contacting us! we will get back to you shortly (DEMO ONLY)";
   form.reset();
+});
+
+
+const like = document.createElement('button');
+const likedCounter = 0;
+function likes(){
+
+};
+
+like.addEventListener(function(like) => {
+  if(like = false){
+   like.textContent = `${likedCounter - 1}`
+  };
+  elif (like = true){
+     like.textContent = `${likedCounter+1}`
+  };
+
 });
