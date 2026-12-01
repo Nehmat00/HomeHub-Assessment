@@ -336,12 +336,7 @@ function SearchCards(){
 };
 
 
-
  Searchbar.addEventListener("input", SearchCards);
-
-
-
-
 
 
 const order = document.getElementById("Sort-Cost")
@@ -445,7 +440,7 @@ submitForm.addEventListener('submit', (e) =>{
       
 
 
-         if (Title === ' '|| subcategory === ' '||category === ' '||Description === ' '||Materials === ' '||Steps === ' '||Cost === 0 || Time === 0 || isNaN(Time) || isNaN(Cost)){
+         if (Title === ' '|| subcategory === ' '||category === ' '||Description === ' '||Materials === ' '||Steps === ' '||Cost <= 0 || Time <= 0 || isNaN(Time) || isNaN(Cost)){
              PromptText.textContent = 'Please fill in relevant fields or check time and cost values'
              PromptText2.textContent = 'Time and cost must be numbers above 0'
              
@@ -465,7 +460,6 @@ submitForm.addEventListener('submit', (e) =>{
             Time : Time,
             Featured : false
             
-       
 
         };
 
@@ -473,10 +467,6 @@ submitForm.addEventListener('submit', (e) =>{
              newProject.warning = warning;
         };
         
-
-
-        
-
      
         mockDATA.push(newProject);
         document.getElementById(category).appendChild(CreateCard(newProject));
@@ -485,5 +475,7 @@ submitForm.addEventListener('submit', (e) =>{
         submitForm.reset();
         SubcategoryForm("");
 });
+
+
 
 
