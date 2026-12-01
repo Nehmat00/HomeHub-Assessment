@@ -404,24 +404,36 @@ const CategorySelect  = document.getElementById("CategorySelect")
 const SubCategorySelect  = document.getElementById("Sub-Category")
 const submitForm = document.getElementById("SubmitForm")
 
-function displayCards(){
-
-}
 
 submitForm.addEventListener('submit', (e) =>{
-        const Title = document.getElementsById('Title').value();
-        const Category = document.getElementsById('Category').value();
-        const Subcategory = document.getElementsById('Subcategory').value();
-        const Description = document.getElementsById('Description').value();
-        const Materials = document.getElementsById('Materials').value();
-        const Steps = document.getElementsById('Steps').value();
-        const Cost = document.getElementsById('Cost').value();
-        const Time = document.getElementsById('Time').value();
+        const Title = document.getElementById('Title').value();
+        const Category = document.getElementById('Category').value();
+        const Subcategory = document.getElementById('Subcategory').value();
+        const Description = document.getElementById('Description').value();
+        const Materials = document.getElementById('Materials').value();
+        const Steps = document.getElementById('Steps').value();
+        const Cost = document.getElementById('Cost').value();
+        const Time = document.getElementById('Time').value();
+        const Featured = document.getElementById('Featured').value();
         const DisclaimerSelect = document.getElementById('Disclaimer').value();
 
         const newProject = {
+            id: mockDATA.Length + 1,
+            Title: document.getElementById('Title').value(),
+            Category: document.getElementById('Category').value(),
+            Subcategory: document.getElementById('Subcategory').value(),
+            Description:  document.getElementById('Description').value(),
+            Materials: document.getElementById('Materials').value(),
+            Steps: document.getElementById('Steps').value(),
+            Cost: document.getElementById('Cost').value(),
+            Time : document.getElementById('Time').value(),
+            Featured : document.getElementById('Featured').value(),
+            DisclaimerSelect: document.getElementById('Disclaimer').value(),
+
 
         };
+
+        mockDATA.push(newProject);
 
         submitForm.reset();
 })
