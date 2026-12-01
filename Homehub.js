@@ -406,30 +406,17 @@ const submitForm = document.getElementById("SubmitForm");
 const PromptText = document.getElementById('PromptText');
 const PromptText2 = document.getElementById('PromptText2');
 
+const SortedSubcategories = {
+        Projects: ["Living Room", "Bathroom", "Garden", "Kitchen"],
+        DIY: ["Painting ", "Carpentry", "Repairs",],
+        LifeHacks:  ["Carpentry", "Storage", "Other"],
+        };
 
-
-submitForm.addEventListener('submit', (e) =>{
-        const Title = document.getElementById('Title').value;
-        const category = CategorySelect.value;
-        const subcategory = SubCategorySelect.value;
-        const Description = document.getElementById('Description').value;
-        const Materials = document.getElementById('Materials').value;
-        const Steps = document.getElementById('Steps').value;
-        const Cost = Number(document.getElementById('Cost').value);
-        const Time = Number(document.getElementById('Time').value);
-        const Disclaimer = document.getElementById('Disclaimer');
-       
-         const SortedSubcategories = {
-            Projects: ["Living Room", "Bathroom", "Garden", "Kitchen"],
-            DIY: ["Painting ", "Carpentry", "Repairs",],
-            LifeHacks:  ["Carpentry", "Storage", "Other"],
-         };
-
-         function SubcategoryForm(category){
+      function SubcategoryForm(category){
         SubCategorySelect.textContent = "Choose an appropriate subcategory";
            
          const selection = SortedSubcategories[category];
-         selection.forEach(function(name) =>{
+         selection.forEach(function(name){
            const option = document.createElement("option");
             option.value = name;
             option.textContent = name;
@@ -437,28 +424,26 @@ submitForm.addEventListener('submit', (e) =>{
          });
 
          }
-        
 
          CategorySelect.addEventListener("change", () =>{
                SubcategoryForm(CategorySelect.value)
          });
 
 
-        const newProject = {
-            id: mockDATA.Length + 1,
-            Title: document.getElementById('Title').value(),
-            Category: document.getElementById('Category').value(),
-            Subcategory: document.getElementById('Subcategory').value(),
-            Description:  document.getElementById('Description').value(),
-            Materials: document.getElementById('Materials').value(),
-            Steps: document.getElementById('Steps').value(),
-            Cost: document.getElementById('Cost').value(),
-            Time : document.getElementById('Time').value(),
-            Featured : false
-            
+submitForm.addEventListener('submit', (e) =>{
+        e.preventDefault();
+        const Title = document.getElementById('TipName').value;
+        const category = CategorySelect.value;
+        const subcategory = SubCategorySelect.value;
+        const Description = document.getElementById('Desc').value;
+        const Materials = document.getElementById('MaterialsI').value;
+        const Steps = document.getElementById('StepsI').value;
+        const Cost = Number(document.getElementById('CostI').value);
+        const Time = Number(document.getElementById('TimeI').value);
+        const Disclaimer = document.getElementById('DisclaimerSelection');
        
+      
 
-        };
 
          if (Title === ' '|| Description === ' '||Materials === ' '||Steps === ' '||Cost === 0 || Time === 0 || isNaN(Time) || isNaN(Cost)){
              PromptText.textContent = 'Please fill in relevant fields or check time and cost values'
@@ -466,18 +451,39 @@ submitForm.addEventListener('submit', (e) =>{
              
          };
 
-        if (!warning.value() === ""){
+    
+          
+            const newProject = {
+            id: mockDATA.Length + 1,
+            Title: Title,
+            Category: category,
+            Subcategory: subcategory,
+            Description:  Description,
+            Materials: Materials,
+            Steps: Steps,
+            Cost: Cost,
+            Time : Time,
+            Featured : false
+            
+       
+
+        };
+
+            if (Disclaimer !== ""){
              newProject.Disclaimer = Disclaimer;
         };
+        
+
 
         
 
      
         mockDATA.push(newProject);
-        document.getElementById(category).appendChild(CreateCard(newProject))
-        PromptText.textContent = 'Project successfully submitted'
-        PromptText2.textContent = ''
+        document.getElementById(category).appendChild(CreateCard(newProject));
+        PromptText.textContent = 'Project successfully submitted';
+        PromptText2.textContent = '';
         submitForm.reset();
+        SubcategoryForm("");
 });
 
 
