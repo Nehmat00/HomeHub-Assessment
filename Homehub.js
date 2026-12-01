@@ -515,17 +515,25 @@ form.addEventListener("submit", (e) =>{
 
 
 const like = document.createElement('button');
-const likedCounter = 0;
+let likedCounter = 0;
+let liked = false;
 function likes(){
 
 };
 
 like.addEventListener(function(like) => {
-  if(like = false){
-   like.textContent = `${likedCounter - 1}`
+  if(liked = false){
+    likedCounter -= 1;
+   like.textContent = `❤️ + ${likedCounter}`;
   };
   elif (like = true){
-     like.textContent = `${likedCounter+1}`
+    likedCounter += 1;
+     like.textContent = `🩶 + ${likedCounter}`;
   };
 
+
+
 });
+
+
+  document.body.appendChild(like)
