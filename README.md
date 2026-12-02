@@ -129,22 +129,36 @@ My original plan was to also include an extra two features:
 
 ## Backend Proposal
 ### Server-side framework: Node.js with Express
+- **Why:**  Its in the same language as my front-end making it a more convenient choice
+
+- **Alternative considered:** Django was my alternative however I would have to use python
+
+- **Trade-off:** Django comes with security protections and form handling. With Node.js I would have to add validation and security myself for the middleware
 
 ### Database: MongoDB
 
+- **Why:** I have past experience with using MongoDB my array is structed in the same way as a MongoDB database and therefore would be less of a learning curve. POSTgreSQL has advanced features that would take longer to learn. MongoDB is more beginner friendly.
+
+
+- **Alternative considered:** POSTgreSQL as it is designed to force connections between data making it better suited for larger amounts of data
+
+
+- **Trade-off:** POSTgreSQL would be better suited if my website grew in size as this database handles structured data compared to MongoDB
 ### Integration approach
-- **API style:** 
+- **API style:** My Front end would communicate with the backend using and express server which fetches the data from my MongoDB database
 
 - **Endpoints:**
+- GET returns projects from all categories displays it on page 
+- POST recieve data from contact forms, storing liked projects and for the submit tip form
 
 
-- **Storing data from features:** 
+- **Storing data from features:** Liked projects, both submit and contact forms would have to be stored in a database without this data would be lost after a refresh. 
 
 ### Deployment  
-- **Hosting:** 
-- **Traffic:** 
-- **Backups:**
-- **Maintenance:**
+- **Hosting:** Pages would be hosted on Github Pages, Database would be managed on MongoDB, Express API would be hosted on HostStinger with their business plan.
+- **Traffic:** Data recieved by the forms would have to be encrypted for security so HTTPS would be the best choice
+- **Backups:** Databases would be backed up regularly so recently submitted tips are stored securely. 
+- **Maintenance:** libraries and modules would have to be updated often to patch security flaws. 
 ### Security
 
 - **Preventions:** Santizing user content such as using regexes to check for a pattern of character letters and symbols certain characters are not allowed.Using textContent instead of innerHTML prevents cross-side scripting attacks.
@@ -154,4 +168,15 @@ My original plan was to also include an extra two features:
 - **Logins:** If website grew in size POSTgreSQL would be better suited as it forces relationships between data and is used for structed data instead of unstructed data. 
 ## GIT evidence
 
+
 ## AI Declaration
+
+I used Claude and Gemini to help with: 
+
+- **Debugging:** Finding errors in my code
+- **Understanding the project features:** Understanding what the feature was and an idea to get started 
+- **Name matching issues:** HTML and javascript naming elements didnt match
+- **Code structure issues:** Fixing bugs caused by the structure and placement of code
+
+
+
