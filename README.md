@@ -128,8 +128,30 @@ My original plan was to also include an extra two features:
  - **Accessibility:** Form includes both mobile and desktop use. This platform uses a font and colours that are easily readable. Clear labels guide users on how to use the website such as error messages.
 
 ## Backend Proposal
+### Server-side framework: Node.js with Express
+
+### Database: MongoDB
+
+### Integration approach
+- **API style:** 
+
+- **Endpoints:**
 
 
+- **Storing data from features:** 
+
+### Deployment  
+- **Hosting:** 
+- **Traffic:** 
+- **Backups:**
+- **Maintenance:**
+### Security
+
+- **Preventions:** Santizing user content such as using regexes to check for a pattern of character letters and symbols certain characters are not allowed.Using textContent instead of innerHTML prevents cross-side scripting attacks.
+
+- **Rate-limiting:**  Preventing DD0S attacks limits amount of content a user can send prevents server overloading
+
+- **Logins:** If website grew in size POSTgreSQL would be better suited as it forces relationships between data and is used for structed data instead of unstructed data. 
 ## GIT evidence
 
 ## AI Declaration
