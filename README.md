@@ -12,6 +12,8 @@ Homehub is a website where users can share their own tips or browse tips from ot
 - Download Zip file 
 - Extract Zip 
 - Click Homehub.HTML to open in your browser
+## Repository
+[View on GitHub](https://github.com/Nehmat00/HomeHub-Assessment)
 
 ## About prototype
 - This prototype was built with javascript, CSS and html it is a frontend demo only and does not store any data in a database.
@@ -32,11 +34,9 @@ My original plan was to also include an extra two features:
 |---|---|---|
 | Sun 29 |F01 and F02 basic testing basic css and html and java mock data readme created and tables|Done|
 | Mon 30| F03, F04, F08 with basic testing |Done|
-| Tue Dec 1|F06, F12 and F06 with basic testing |Done |
-| Wed Dec 2 |Debugging finish readme documentation  |  |
-| Thu Dec 3| Final testing with proof  | |
-| Fri Dec 4| Prepare for submitting final checks | |
-| Sat Dec 5 |Submission| |
+| Tue Dec 1|F06, F12 and F06 with basic testing final testing proof, legal and ethical and backend proposal write up and feature justifications and AI declaration (full readme done) |Done|
+
+
 
 
 
@@ -167,6 +167,115 @@ My original plan was to also include an extra two features:
 
 - **Logins:** If website grew in size POSTgreSQL would be better suited as it forces relationships between data and is used for structed data instead of unstructed data. 
 ## GIT evidence
+| ID | Message |
+|---|---|
+| 904c8f0 | Ai Declaration write up |
+| f1612be | backend proposal |
+| d6c6296 | legal and ethical |
+| 0f4718b | testing about risk assessment |
+| 97e9c70 | readme updated |
+| 34074fd | Demo only texts displayed |
+| d5fc1a0 | like button works bug fixed |
+| c197708 | adding like function to cards |
+| 3ab58e1 | like button version 3 |
+| f524aff | like button version 2 |
+| c85b95b | creating like counter to track likes |
+| d6876da | contact form functional |
+| 5c7826a | fixing button submit contact |
+| 8c9e83e | bug fixing contact form |
+| 2c4ce25 | fixed bugs contact form |
+| d6aec4c | contact form name email and reason validation |
+| f48dd58 | testing table updated submission form f06 |
+| 88b8f43 | bug fixed for negative or null time or cost |
+| dad0032 | testing table updated |
+| 425c87e | submit form (working) |
+| d867444 | bug fixing submit form |
+| dd7a681 | bug fixing submit form |
+| 99f3dca | bug fixing select categories submit form |
+| c496d86 | bug fixing submit form |
+| 347e6ae | submit subcategory bug fixing |
+| d536ab1 | adding event listener category select submit form |
+| 03d09c3 | creating subcategory selections submit form |
+| caf728d | subcategory lists |
+| b5f578b | bug fixes creating form structure from user input |
+| 8ab2490 | validation check tweaks |
+| d145527 | validation check |
+| 341d17a | disclaimer warning value |
+| bb446c3 | fixing bugs submit form creating object |
+| 5b30e80 | creating layout of a new project |
+| 1fa3b8a | creating submit form data input |
+| 8485956 | submenus fixed (mobile) |
+| 16d66c3 | submenu mobile menu bug fixes |
+| 5cbb61d | bug fixes submenu mobile |
+| d2a3940 | submenus mobile bug fixing |
+| e0030b5 | trying to fix bug submenus jump to their main category (mobile) |
+| 1dfdda9 | readme testing update F08 |
+| 9894dce | main menus working mobile menu |
+| 010ceac | fixing css hover |
+| 379ed04 | fixing css bugs mobile menu |
+| dcede82 | bug fixed mobile menu |
+| ab4b4b9 | menu displays when screen width is 800px or less |
+| 17d54ab | css fixes mobile nav menu f08 |
+| 08a38e7 | mobile nav functionality function |
+| f0b5726 | mobile navigation code |
+| ab49020 | creating mobile navigation bar css based on screen width |
+| 469de10 | Search function fixed working |
+| 66e7df3 | fixing bugs search function |
+| 6484bd1 | bug fixes search function |
+| 64d431f | search regex created for invalid search items |
+| 26d4d53 | search function tweaks term matching |
+| 48b0706 | building term matching function |
+| 0c698de | testing table updated  f04 |
+| 1a39873 | sort function works unsorted descending and ascending (costs) |
+| 8fdb22b | tweaking sort function |
+| 648841e | sort function ascending and descend working |
+| e3a8957 | html bug fixes |
+| 735e095 | cost function tweaks |
+| fa0ee0d | sort costs function tweaks |
+| 57310d0 | card cost function building |
+| 8816673 | cost function f04 development |
+| 3cacbc1 | readme updated |
+| fb1b22e | generated more data kept same structure for testing functions effectively |
+| da68c16 | Subcategory function working |
+| 57a9dd4 | subcategories code fixing bugs |
+| d9f0f34 | subcategories code |
+| a832dba | subcategories code (2) |
+| f79bc6a | Data attributes HTML fixed |
+| bfbacfd | subcategory attribute fixes |
+| c484590 | subcategory nav |
+| 5fb2f7f | life hack nav bug fixed |
+| bfd7a50 | safety warning bug fixed |
+| a9f80be | warning message for cards |
+| e5ab5d3 | cards search and sorted in corrected categories (Main categories only) |
+| 52c0834 | checks category and appends to appropriate category |
+| ee72eb2 | forgot to seperate data with braces so only showed 2 cards |
+| d721b47 | Fixed links wrong or incomplete id names |
+| e594f03 | script placement bug fixed cards now display forgot to add the elements onto the card using append |
+| eb0c734 | bug fix data.Featured |
+| 6bc3aab | creating a featured section checking boolean value |
+| 93f3f45 | readme tables basic overview of project f01 tests |
+| de87480 | modifications createcard function |
+| 8316a24 | improved cards generator |
+| fec69c2 | creating cards |
+| d9a02b1 | rename |
+| 169c435 | mock data (1) |
+| 18cd8f8 | improved css layout spacing |
+| 323264b | drop down menus improved spacing and size CSS |
+| 5d5b10e | css layout improved |
+| 1f4521c | css layout improvement |
+| 7e03708 | Css working drop downs |
+| ec94927 | dropdown css |
+| 7e4c728 | links css |
+| 2358bda | css font and colours added layout and design for easy readability |
+| 4f774a8 | fixed links submit and contact |
+| d51f3c0 | Navigation links working HTML added entry points HTML |
+| 5c9ee74 | added search html and buttons for both forms |
+| a425c43 | sections added submit form added category and subcategory select HTML attributes |
+| 171ae72 | HTML submit form with warning checkboxes |
+| bdd2c3f | Contact form html created  and divisions for main sections |
+| 24733f3 | Basic html homehub about |
+| 01c9fb2 | Initial commit |
+
 
 
 ## AI Declaration
@@ -178,5 +287,17 @@ I used Claude and Gemini to help with:
 - **Name matching issues:** HTML and javascript naming elements didnt match
 - **Code structure issues:** Fixing bugs caused by the structure and placement of code
 
+- Rest of the screenshots are in the AI evidence folder
 
+[AI Screenshots](Ai-evidence)
 
+| Reason | Screenshot| 
+|--------|-----------|
+|Help creating a table (I reviewed and changed)| [Table](Ai-evidence/testingtable.png)   | 
+|CSS Naming problems | [CSS](Ai-evidence/testingtable.png)           | 
+|Code structure bug       | [bug1](Ai-evidence/function-calling.png) | 
+|Code structure bug filter placed in wrong place |[filter](Ai-evidence/Filter-placement.png) | 
+|Code structure bug changing code placement| [bug2](Ai-evidence/codestructure-errors.png)   | 
+
+- Wrote HTML myself with a few tweaks from AI same with CSS
+ 
